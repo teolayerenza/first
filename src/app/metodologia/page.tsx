@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Block, Page, Table } from "@/components/prose";
+import { COSTS, fmtMoney } from "@/lib/costs";
 import { DEFAULT_CONFIG as C } from "@/lib/domain/config";
 
 export const metadata: Metadata = { title: "Metodología", description: "Cómo se calcula cada número de Pocitos LP." };
@@ -53,6 +54,35 @@ export default function MetodologiaPage() {
       <Block title="Zonas y rankings">
         <p>Las zonas son los cuadrantes entre avenidas (por ejemplo, “7–13 / 44–51”). La franja 51–53 se une con 53–60.</p>
         <p>Para entrar al ranking, una zona necesita al menos {C.rankingMinSurveyedPct}% de sus calles relevadas.</p>
+      </Block>
+
+      <Block id="costos" title="Cuánto costaría arreglarlas">
+        <p>
+          Es una estimación, no un presupuesto. Se calcula con los km de cada estado, un ancho medio de calzada de {COSTS.widthM.toLocaleString("es-AR")} m
+          y precios por m² sacados de licitaciones municipales recientes (precios de {COSTS.asOf}):
+        </p>
+        <Table
+          head={["Trabajo", "Para", "Precio por m² (bajo – medio – alto)"]}
+          rows={[
+            ["Fresado y carpeta asfáltica nueva", "Cuadras gastadas", COSTS.rehab.map((n) => `$${n.toLocaleString("es-AR")}`).join(" – ")],
+            ["Pavimento de cero (base, carpeta y cordón cuneta)", "Cuadras muy deterioradas y “todo de cero”", COSTS.rebuild.map((n) => `$${n.toLocaleString("es-AR")}`).join(" – ")],
+          ]}
+        />
+        <p>
+          Una cuadra media del casco ({COSTS.cuadraM} m) hecha de cero sale unos {fmtMoney(COSTS.rebuild[1] * COSTS.cuadraM * COSTS.widthM)}.
+          Las nuevas y buenas no suman costo. No incluye desagües, veredas ni iluminación.
+        </p>
+        <p>De dónde salen los precios:</p>
+        <ul className="list-disc pl-5">
+          <li>La Plata, Licitación 40/2026 (pavimentación urbana, dos zonas): presupuesto oficial de $38.096 millones; Licitación 44/2026: $19.050 millones para repavimentar 25 avenidas y carpeta asfáltica en 500 cuadras.</li>
+          <li>Plan 1.000 Cuadras de La Plata (2024): unos $70 millones por cuadra; una licitación de Bahía Blanca, $64 millones por cuadra con base, carpeta, cordón cuneta y badenes.</li>
+          <li>San Jerónimo Norte, Santa Fe (2026): $41,8 millones una cuadra de 100 m, sin la mano de obra municipal.</li>
+          <li>Concepción del Uruguay, Entre Ríos (noviembre de 2026): $438 millones la mano de obra de 13 cuadras de hormigón.</li>
+        </ul>
+        <p>
+          Vialidad Nacional no publica costos por km que sirvan para calles urbanas: sus obras son rutas, hoy por concesión. Los precios se
+          actualizan cuando haya nuevas licitaciones con presupuesto y metros publicados.
+        </p>
       </Block>
 
       <Block title="Límites honestos">

@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import type { Dashboard as DashboardData } from "@/lib/data/types";
 import type { LngLat } from "@/lib/domain/types";
+import { COSTS, estimateCosts, fmtMoney, type Range } from "@/lib/costs";
 import { fmt1, fmtInt, fmtPct, fmtPp, relativeDays } from "@/lib/format";
 import { AnonymityStatement } from "../anonymity";
 import { LiveNow, LiveRefresh } from "../live";
@@ -189,6 +190,11 @@ export function Dashboard({ data, casco, zone }: Props) {
         </div>
       </Chapter>
 
+      {/* Costos: asfalto. Cuánto costaría arreglar lo relevado y hacer todo de cero. */}
+      <Chapter id="costos" label="Costos" className="bg-asphalt text-asphalt-ink">
+        <CostsChapter kpis={kpis} zone={zone?.name} />
+      </Chapter>
+
       {/* Sumate: el campo verde, con el primer paso ya abierto. */}
       <Chapter id="sumate" label="Sumate" className="bg-green text-green-ink">
         <div className="grid items-end gap-8 sm:gap-12 lg:min-h-[60svh]">
@@ -215,5 +221,55 @@ export function Dashboard({ data, casco, zone }: Props) {
         )}
       </Chapter>
     </div>
+  );
+}
+
+const between = (r: Range) => `entre ${fmtMoney(r[0])} y ${fmtMoney(r[2])}`;
+
+function CostsChapter({ kpis, zone }: { kpis: DashboardData["kpis"]; zone?: string }) {
+  const c = estimateCosts(kpis);
+  const where = zone ? `la zona ${zone}` : "el casco";
+  return (
+    <>
+      <h2 className="max-w-[18ch] text-head">¿Cuánto costaría arreglarlas?</h2>
+      <p className="mt-4 max-w-[52ch] text-lead leading-snug text-asphalt-ink-2">
+        Una estimación con precios de licitaciones municipales recientes. Se actualiza a medida que los vecinos califican sus cuadras.
+      </p>
+      <div className="mt-8 grid gap-2 sm:mt-12 lg:grid-cols-3">
+        <div className="flex flex-col bg-asphalt-2 p-5 sm:p-7">
+          <p className="text-lead font-semibold leading-tight">{fmtMoney(c.cuadra[1])}</p>
+          <p className="mt-3">una cuadra de {COSTS.cuadraM} m hecha de cero: base, carpeta asfáltica y cordón cuneta.</p>
+          <p className="mt-2 text-small text-asphalt-ink-2">{between(c.cuadra)}</p>
+        </div>
+        <div className="flex flex-col bg-asphalt-2 p-5 sm:p-7">
+          {c.surveyed ? (
+            <>
+              <p className="text-lead font-semibold leading-tight">{fmtMoney(c.surveyed[1])}</p>
+              <p className="mt-3">
+                para arreglar lo relevado ({fmtInt(c.surveyedKm)} km): carpeta nueva en las gastadas y rehacer las muy deterioradas.
+              </p>
+              <p className="mt-2 text-small text-asphalt-ink-2">{between(c.surveyed)}</p>
+            </>
+          ) : (
+            <p className="text-lead leading-snug">Todavía no hay cuadras relevadas para estimar cuánto cuesta arreglarlas.</p>
+          )}
+        </div>
+        <div className="flex flex-col bg-paint p-5 text-paint-ink sm:p-7">
+          <p className="text-lead font-semibold leading-tight">{fmtMoney(c.fromZero[1])}</p>
+          <p className="mt-3">para hacer todo {where} de cero: {fmtInt(c.totalKm)} km, {fmt1(c.m2 / 1e6)} millones de m².</p>
+          <p className="mt-2 text-small">{between(c.fromZero)}</p>
+        </div>
+      </div>
+      {c.projected && (
+        <p className="mt-6 max-w-[60ch] text-lead leading-snug">
+          Si el resto {zone ? `de la zona ${zone}` : "del casco"} estuviera como lo relevado, arreglarlo todo costaría {fmtMoney(c.projected[1])}.
+          {kpis.pctSurveyed < 20 && <span className="text-asphalt-ink-2"> Con el {fmtPct(kpis.pctSurveyed)} relevado, es una proyección gruesa.</span>}
+        </p>
+      )}
+      <p className="mt-6 max-w-[60ch] text-small text-asphalt-ink-2">
+        Precios de {COSTS.asOf}. No incluye desagües ni veredas.{" "}
+        <a href="/metodologia#costos" className="font-semibold text-asphalt-ink underline">Cómo se calcula y de dónde salen los precios</a>.
+      </p>
+    </>
   );
 }

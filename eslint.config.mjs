@@ -14,6 +14,9 @@ const eslintConfig = defineConfig([
     "next-env.d.ts",
     // Copiado de node_modules en predev/prebuild (scripts/copy-maplibre-worker.mjs).
     "public/maplibre-gl-worker.mjs",
+    // Proyectos aparte que viven en este repo (tienen su propia configuración).
+    "viajes-marcelo/**",
+    "reels/**",
   ]),
 ]);
 

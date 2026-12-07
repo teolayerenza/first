@@ -1,0 +1,39 @@
+# Cuánto costaría arreglar las calles (estimación)
+
+Capítulo "¿Cuánto costaría arreglarlas?" del tablero y sección "Cuánto costaría arreglarlas" de `/metodologia`.
+Código: `src/lib/costs.ts` (parámetros en `COSTS`). Es una cuenta sobre los KPIs (km por estado), no una regla de
+estado: por eso no está en `src/lib/domain` ni en SQL.
+
+## Modelo
+
+- **Superficie:** km del estado × 1.000 × ancho medio de calzada (**9,7 m**: calles de ~9 m y avenidas por mano de
+  ~11 m; sale de 312,8 km de calles a 9 m + 175,2 km de avenidas a 11 m + 7,2 km de plazas a 9 m ≈ 4,8 millones de m²
+  en 495 km).
+- **Gastada → fresado + carpeta asfáltica nueva:** $20.000 / $28.000 / $38.000 por m² (bajo / medio / alto).
+- **Muy deteriorada → pavimento de cero** (base, carpeta y cordón cuneta): $55.000 / $75.000 / $100.000 por m².
+- **Nueva y buena:** sin costo.
+- **Cuadra media del casco:** 127 m (promedio de `data/cuadras.json`) × 9,7 m = 1.232 m² → de cero ≈ **$92 millones**
+  (entre $68 y $123 millones).
+- **Todo el casco de cero:** 4,8 millones de m² × $75.000 ≈ **$360 mil millones** (entre $264 y $480 mil millones).
+- **Proyección:** costo de lo relevado × (km totales / km relevados). Con poco relevado es gruesa y el tablero lo dice.
+- No incluye desagües, veredas, iluminación ni señalización.
+
+## Fuentes (precios de 2024 a 2026)
+
+| Fuente | Dato | Uso |
+|---|---|---|
+| La Plata, Licitación 40/2026 "Pavimentación urbana del partido de La Plata" ([laplata1](https://www.laplata1.com/2026-10-27/alak-destinara-mas-de-38-mil-millones-para-obras-de-pavimentacion-y-mejoras-en-las-calles-de-la-plata-126870/), [InfoPlatense](https://www.infoplatense.com.ar/obras-la-plata-licitaciones-viales-hidraulicas-paseo-del-bosque/)) | Presupuesto oficial $38.096 millones (Zona Norte $19.049,6 M, Zona Sur $19.046,9 M): pavimentación y rehabilitación, fresado y carpeta, bacheo, mejorado de tierra, pluviales | Contexto del gasto municipal; sin metros publicados en las notas |
+| La Plata, Licitación 44/2026 avenidas ([Punto Capital](https://www.puntocapitalnoticias.com/la-plata-licita-obras-por-mas-de-19-000-millones-para-pavimentar-25-avenidas/), [0221](https://www.0221.com.ar/la-plata/avanza-el-millonario-plan-obras-la-plata-asfaltar-25-venidas-y-mejorar-el-mantenimiento-urbano-n138441)) | $19.049,6 millones: repavimentación de 25 avenidas y carpeta asfáltica en 500 cuadras | Techo de ~$38 M por cuadra de carpeta (incluye avenidas) → rango de fresado + carpeta |
+| Plan 1.000 Cuadras, La Plata, 2024 ([Infocielo](https://www.infocielo.com/politica-y-economia/julio-alak-impulsa-un-polemico-plan-lo-milei-donde-los-vecinos-deberan-pagarse-el-asfalto-n790900), [El Día](https://www.eldia.com/nota/2024-7-9-3-49-22-con-consorcios-vecinales-alak-impulsa-un-plan-1-000-cuadras--politica-y-economia)) | ~$70 millones por cuadra; Bahía Blanca $64 millones por cuadra (base, carpeta, cordón cuneta, badenes) | Pavimento de cero, valor 2024 |
+| San Jerónimo Norte, Santa Fe, 2026 ([El Litoral](https://www.ellitoral.com/regionales/pavimentacion-transparencia-financiamiento-vecinos_0_7SEBXqyDw4.html)) | $41,8 millones una cuadra de 100 m ($209.155 por metro de frente), sin mano de obra municipal | Piso del rango de cero |
+| Concepción del Uruguay, Entre Ríos, nov. 2026 ([03442](https://03442.com.ar/2026/11/se-van-a-pavimentar-otras-13-cuadras-en-el-barrio-30-de-octubre/)) | $438 millones la mano de obra de 13 cuadras de hormigón (~$33,7 M por cuadra) | Mano de obra sola: el total supera ese valor |
+| Chajarí, Entre Ríos, 2026 ([municipio](https://chajari.gob.ar/blog/noticias-2/se-presentaron-dos-oferentes-para-la-compra-de-hormigon-para-pavimentar-calle-moreno-166)) | $82,5 millones el hormigón de 3 cuadras (~$27,5 M por cuadra) | Material solo |
+| Vialidad Nacional ([iProfesional](https://www.iprofesional.com/actualidad/460957-el-gobierno-adjudico-2500-kilometros-de-rutas-y-confirmo-las-empresas-concesionarias)) | Rutas por concesión (tarifa de peaje), sin costo por km publicado | No sirve para calles urbanas |
+
+## Para mejorar la estimación
+
+- Pedir a la Municipalidad de La Plata (Secretaría de Obras Públicas) el **pliego y el cómputo** de las licitaciones
+  40/2026 y 44/2026: con m² y precios unitarios se reemplazan los rangos por valores locales.
+- Pliegos de OPISU (provincia) con presupuesto y metros: `adquisiciones.opisu.gba.gob.ar` (no se pudieron leer desde el
+  entorno de desarrollo).
+- Actualizar `COSTS` en `src/lib/costs.ts` y esta tabla cuando haya datos nuevos, con la fecha de los precios.
