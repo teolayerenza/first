@@ -1,0 +1,221 @@
+================================================================================
+DOSSIER DE PROYECTO: PLAN CALLE NUEVA 2028
+Renovación integral de las calles del Casco Urbano de La Plata
+Versión corregida — diciembre de 2026
+================================================================================
+
+Todos los montos están en pesos de 2026 (precios de septiembre de 2026 para obra vial; presupuestos municipales
+2026 y 2027). Se actualizan por el Índice del Costo de la Construcción (INDEC) al momento de licitar.
+
+--------------------------------------------------------------------------------
+1. RESUMEN EJECUTIVO
+--------------------------------------------------------------------------------
+- Objetivo: renovar el 100% de las calles del Casco Urbano de La Plata (perímetro de las avenidas 31, 32, 72 y 122)
+  con fresado y carpeta asfáltica nueva, a partir de 2028.
+- Plan principal: 8 años (2028–2035), unas 437 cuadras por año y unos $51.500 millones anuales.
+- Plan acelerado: 4 años (2028–2031), unas 874 cuadras por año y unos $103.000 millones anuales, con cofinanciamiento
+  de la Provincia de Buenos Aires (ver Proyecto de Declaración).
+- Financiamiento del plan principal, sin nuevos impuestos: reasignación de partidas no prioritarias del Presupuesto
+  Municipal ($37.372 millones por año, 73% del costo anual) y el 27% restante ($14.144 millones por año) desde la
+  partida vial vigente (equivale al 18% del paquete vial municipal licitado en 2026).
+- Transparencia: tablero público, cuadra por cuadra, con lo licitado, lo ejecutado y los precios adjudicados.
+
+--------------------------------------------------------------------------------
+2. EL CASCO URBANO EN NÚMEROS
+--------------------------------------------------------------------------------
+Medición sobre la cartografía abierta de OpenStreetMap (ODbL), contando cada calle por su eje (las avenidas de doble
+mano, una sola vez):
+
+- Calles: 310,7 km.  Avenidas: 76,9 km.  Diagonales: 42,3 km.  Calles en plazas: 7,2 km.
+- Total: 437 km de calles, unas 3.500 cuadras (cuadra media de 125 m).
+- Superficie de calzada (calles de 8 m de ancho; avenidas y diagonales de 14 m): 4,21 millones de m²
+  (2,54 millones en calles y 1,67 millones en avenidas y diagonales).
+
+Corrección respecto de la versión anterior: se habían estimado 2.350 cuadras, 282 km y 2,59 millones de m². La
+cuadrícula del casco tiene bastante más; aun sin el sector entre la avenida 1 y la 122, son unos 382 km.
+
+--------------------------------------------------------------------------------
+3. PRECIOS UNITARIOS (SEPTIEMBRE DE 2026)
+--------------------------------------------------------------------------------
+Fuente principal: Cómputo y Presupuesto Oficial de la Municipalidad de La Plata, Zona 2 (mes base febrero de 2023),
+actualizado por el ICC del INDEC.
+
+Ítem                                           Costo-costo feb. 2023   Precio final feb. 2023*   Sep. 2026 (×8,1)
+Carpeta de concreto asfáltico 6 cm             $5.601,66 / m²          $9.233 / m²
+Riego de imprimación                           $288,27 / m²            $475 / m²
+Fresado de carpeta existente 5 cm              $407,72 / m²            $672 / m²
+FRESADO + CARPETA 6 CM + RIEGO                                         $10.380 / m²              ≈ $83.800 / m²
+
+* Precio final = costo × 1,648, el mismo coeficiente del cómputo oficial: gastos generales 15%, gastos financieros 2%,
+  beneficio 10%, IVA + IIBB + impuesto al cheque 25,95% y honorarios 1,6%.
+Factor ICC (INDEC, Gran Buenos Aires): febrero–diciembre de 2023 ≈ ×2,77 (estimado), 2024 +91,4%, 2025 +22,9%,
+enero–septiembre de 2026 +23,9% → ≈ ×8,1. Rango resultante: $78.700 a $89.200 por m².
+
+Contraste: contrato del Gobierno de la Ciudad de Buenos Aires "Parque Carrasco – Etapa 2" (junio de 2026):
+carpeta CAC D19 de 7 cm a $65.828,81/m² (2.164 m²) y fresado de 4 cm a $23.351,46/m². Es un trabajo chico dentro de
+la obra de un parque, no un precio oficial de referencia.
+
+Espesores: en las licitaciones municipales de La Plata la carpeta habitual es de 5 a 6 cm (Anexo II, planilla de
+oferta). Este plan usa 6 cm en calles y 7 cm en avenidas y diagonales (+$13.000/m²).
+
+Corrección respecto de la versión anterior: el "estándar plazas" (carpeta de 7 cm alrededor de Plaza Rocha, Italia y
+San Martín) no surge del pliego de la Plaza Rocha (mayo de 2024, $921,8 millones), que no incluye asfalto de calles:
+es una obra de arquitectura (solados, contrapiso, iluminación y paisajismo). Se retira esa referencia.
+
+--------------------------------------------------------------------------------
+4. PRESUPUESTO
+--------------------------------------------------------------------------------
+A) Una cuadra tipo de calle (120 m × 8 m = 960 m²): 960 m² × $83.800 = $80,4 millones.
+B) Una cuadra de avenida (120 m × 14 m, carpeta de 7 cm): $162,6 millones.
+
+C) Todo el Casco Urbano:
+   - Calles: 2,54 millones de m² × $83.800                                  = $213.000 millones
+   - Avenidas y diagonales: 1,67 millones de m² × $96.800                   = $162.000 millones
+   - Subtotal                                                               = $375.000 millones
+   - Contingencias 10% (bacheo profundo de base, señalización, ajuste de tapas y sumideros)
+   - TOTAL                                                                  = $412.000 millones (~USD 284 millones
+                                                                               a $1.450)
+   - Rango: $291.000 a $503.000 millones (según perímetro, anchos y precio unitario).
+
+No incluye: desagües pluviales nuevos, veredas, iluminación ni redeterminación de precios después de 2026.
+
+--------------------------------------------------------------------------------
+5. CRONOGRAMA (A PARTIR DE 2028)
+--------------------------------------------------------------------------------
+2027 — Preparación: relevamiento público del estado de cada cuadra, proyecto ejecutivo por zonas, pliegos y
+       licitación de la primera etapa.
+Plan principal 2028–2035 (8 años): 437 cuadras por año, $51.500 millones por año. Orden por zonas (cuadrantes entre
+       avenidas), empezando por las cuadras en peor estado y las de mayor tránsito y transporte público.
+Plan acelerado 2028–2031 (4 años): 874 cuadras por año, $103.000 millones por año, con cofinanciamiento provincial.
+
+Capacidad: en 2026 el municipio licitó carpeta asfáltica en 500 cuadras y bacheo en unas 9.000. El plan principal
+(437 cuadras por año) está en ese orden de magnitud; el acelerado requiere ampliar la capacidad de planta y frentes de
+obra.
+
+--------------------------------------------------------------------------------
+6. FINANCIAMIENTO (PLAN PRINCIPAL, SIN NUEVOS IMPUESTOS)
+--------------------------------------------------------------------------------
+Presupuesto municipal: $462.290 millones en 2026 (Ordenanza N° 12.686) y $578.738 millones proyectados para 2027.
+
+Reasignaciones propuestas (por año):
+1. Ente Municipal de La Plata: eliminar las remesas de la Administración Central.
+   Presupuesto 2026: $6.019 millones, de los cuales $1.334 millones son recursos propios y $4.685 millones remesas
+   (Ordenanza N° 12.686, art. 6).                                                         $4.685 millones
+2. Estructuras políticas (2027): Secretaría General $38.946 M, Jefatura de Gabinete $20.195 M, Secretaría Privada
+   $2.053 M, Relaciones con la Comunidad $837 M y Relaciones Internacionales $162 M = $62.193 M. Reducción del 35%,
+   a precisar por programa (estas jurisdicciones incluyen también servicios y personal no político).     $21.768 millones
+3. Cultura, festivales y pauta no esencial (2027: $10.711 M), reducción del 50%.           $5.356 millones
+4. Áreas administrativas superpuestas (2027): Economía Popular $3.046 M, Coordinación $3.355 M y Modernización
+   $960 M = $7.361 M, fusión y reducción del 50%.                                          $3.680 millones
+5. Concejo Deliberante (2026: $6.278 M), reducción del 30% del gasto de funcionamiento.     $1.883 millones
+
+TOTAL REASIGNACIONES: $37.372 millones por año = 73% del plan principal (36% del acelerado).
+Complemento desde la partida vial vigente: $14.144 millones por año (18% de los $79.197 millones licitados en 2026
+para todo el partido). El resto de la partida vial sigue destinado a los barrios fuera del casco.
+
+Correcciones respecto de la versión anterior:
+- Ente Municipal: el ahorro posible son las remesas ($4.685 M), no el presupuesto total ($6.019 M); sus recursos
+  propios son $1.334 M, no ~$130 M.
+- Estructuras políticas: la suma de las partidas es $62.193 M (antes figuraba $58.997 M).
+- Contrataciones directas de mantenimiento: se retira el punto; en julio de 2026, tras la observación del Tribunal de
+  Cuentas, ese esquema fue reemplazado por uno licitado.
+- Cobertura: los recortes cubren el 73% del plan a 8 años, no el 71% del plan a 4 años.
+
+--------------------------------------------------------------------------------
+7. FUENTES
+--------------------------------------------------------------------------------
+Obra vial y precios
+1. Municipalidad de La Plata — Cómputo y Presupuesto Oficial, Zona 2 (mes base febrero de 2023).
+2. Municipalidad de La Plata — Anexo II, Planilla de Oferta (zonas 1 y 2).
+   https://www.laplata.gob.ar:8080/web-central/uploads/archivos/8946061178553468777.pdf
+3. Municipalidad de La Plata — Pliego "Puesta en valor de Plaza Rocha" (mayo de 2024).
+   https://www.laplata.gob.ar:8080/web-central/uploads/archivos/4107046580244412065.pdf
+4. GCABA — Balance de economías y demasías, "Parque Carrasco – Etapa 2", IF-2026-28506320-GCABA-DGO (18/06/2026).
+   https://documentosboletinoficial.buenosaires.gob.ar/publico/PE-DIS-MMIGC-DGO-22-26-ANX.pdf
+5. INDEC — Índice del Costo de la Construcción (ICC), Gran Buenos Aires.
+   https://www.indec.gob.ar/Nivel4/Tema/3/5/33
+6. Licitaciones Públicas N° 40/2026 ($38.096 M, pavimentación urbana, dos zonas), N° 43/2026 ($10.712 M, conservación
+   vial e hidráulica) y N° 44/2026 ($19.049,6 M, 25 avenidas y carpeta en 500 cuadras).
+   https://www.laplata1.com/2026-10-27/alak-destinara-mas-de-38-mil-millones-para-obras-de-pavimentacion-y-mejoras-en-las-calles-de-la-plata-126870/
+   https://www.puntocapitalnoticias.com/la-plata-licita-obras-por-mas-de-19-000-millones-para-pavimentar-25-avenidas/
+7. Cartografía: OpenStreetMap (© colaboradores de OpenStreetMap, ODbL).
+
+Presupuesto municipal
+8. Ordenanza N° 12.686 — Presupuesto 2026.
+   https://sibom.slyt.gba.gob.ar/bulletins/14010/contents/2319862
+9. Proyecto de Presupuesto 2027, desglose por secretaría.
+   https://www.0221.com.ar/la-plata-ya-tiene-presupuesto-2027-y-casi-la-mitad-se-destinara-al-area-obras-y-servicios-publicos-n137510
+10. Contrataciones de mantenimiento con cooperativas (reemplazo del esquema directo, julio de 2026).
+   https://www.0221.com.ar/la-plata/adjudicaron-la-plata-el-mantenimiento-del-espacio-publico-los-barrios-53-cooperativas-trabajo-n131833
+
+Pendiente de verificar antes de presentar: el cierre anual 2023 del ICC (estimado) y la apertura por programa de las
+secretarías del punto 6.2.
+
+--------------------------------------------------------------------------------
+8. PIEZA DE DIFUSIÓN
+--------------------------------------------------------------------------------
+TÍTULO: PLAN CALLE NUEVA 2028
+SUBTÍTULO: Todas las calles del Casco Urbano de La Plata, renovadas en 8 años, sin subir un solo impuesto.
+
+Alrededor de algunas plazas remodeladas hay asfalto nuevo, pero a pocas cuadras los pozos rompen trenes delanteros,
+frenan los colectivos y complican la vida diaria de los platenses.
+
+Hicimos la cuenta con números oficiales:
+- Renovar una cuadra (120 m × 8 m) con fresado y carpeta asfáltica nueva: $80 millones.
+- Todo el Casco Urbano (437 km, unas 3.500 cuadras): $412.000 millones.
+- El plan: desde 2028, 437 cuadras por año durante 8 años, $51.500 millones por año.
+
+¿De dónde sale la plata? Sin tocar Salud, Educación ni Seguridad:
+- $4.685 millones por año dejando de cubrir con remesas al Ente Municipal de La Plata.
+- $21.768 millones por año reduciendo un 35% las estructuras políticas (Secretaría General, Jefatura de Gabinete,
+  Secretaría Privada, Relaciones con la Comunidad e Internacionales).
+- $5.356 millones por año reduciendo a la mitad festivales, recitales masivos y pauta no esencial.
+- $3.680 millones por año fusionando Economía Popular, Coordinación y Modernización.
+- $1.883 millones por año reduciendo un 30% el gasto del Concejo Deliberante.
+Total: $37.372 millones por año, el 73% del plan. El 27% restante sale de la partida vial que ya existe.
+
+Con apoyo de la Provincia, el mismo plan se puede hacer en 4 años. Cada cuadra, con su precio y su avance, publicada
+en internet.
+
+--------------------------------------------------------------------------------
+9. PROYECTO DE DECLARACIÓN — HONORABLE CÁMARA DE DIPUTADOS DE LA PROVINCIA DE BUENOS AIRES
+--------------------------------------------------------------------------------
+PROYECTO DE DECLARACIÓN
+
+La Honorable Cámara de Diputados de la Provincia de Buenos Aires
+
+DECLARA:
+
+Que vería con agrado que el Poder Ejecutivo Provincial, a través del Ministerio de Infraestructura y Servicios
+Públicos y de la Dirección de Vialidad de la Provincia de Buenos Aires, celebre con la Municipalidad de La Plata un
+convenio de cofinanciamiento del "Plan Calle Nueva 2028", destinado a la renovación integral de las calles del Casco
+Urbano de la ciudad de La Plata, comprendido entre las avenidas 31, 32, 72 y 122, mediante fresado y carpeta asfáltica
+nueva, con el objetivo de ejecutarlo en cuatro (4) años a partir de 2028, en lugar de los ocho (8) años que permite el
+financiamiento municipal, y con un tablero público de seguimiento de cada cuadra intervenida.
+
+FUNDAMENTOS
+
+Señor Presidente:
+
+El presente Proyecto de Declaración propone una solución estructural, medible y financieramente sustentable al
+deterioro acumulado de las calles del Casco Urbano de la ciudad de La Plata, capital de la Provincia de Buenos Aires.
+
+El Casco Urbano tiene unos 437 kilómetros de calles, avenidas y diagonales, equivalentes a unas 3.500 cuadras y a
+4,21 millones de metros cuadrados de calzada. Sobre esa traza circulan a diario el transporte público, la actividad
+administrativa de los tres poderes del Estado provincial, la comunidad universitaria de la Universidad Nacional de La
+Plata y cientos de miles de vecinos de toda la región capital.
+
+Con los precios del cómputo oficial de la Municipalidad de La Plata actualizados por el Índice del Costo de la
+Construcción del INDEC, renovar una cuadra tipo de 120 metros por 8 metros con fresado y carpeta asfáltica nueva
+cuesta unos $80 millones, y el Casco Urbano completo, unos $412.000 millones a valores de 2026.
+
+La Municipalidad puede financiar un plan de ocho años (unas 437 cuadras y $51.500 millones por año) reasignando
+partidas no prioritarias de su presupuesto, sin crear tributos, y complementando con una parte de su partida vial
+vigente. Para completar la obra en cuatro años, como corresponde a la urgencia del problema, se necesitan unos
+$65.660 millones anuales adicionales, que esta Honorable Cámara propone cofinanciar desde la Provincia mediante un
+convenio específico.
+
+Se propicia, además, que toda inversión del plan cuente con un tablero público de seguimiento geolocalizado,
+detallando cuadras intervenidas, precios unitarios adjudicados y certificados de calidad de obra.
+
+Por los motivos expuestos, solicito a mis pares el acompañamiento del presente Proyecto de Declaración.
