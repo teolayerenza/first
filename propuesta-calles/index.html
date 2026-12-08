@@ -8,130 +8,135 @@
 <meta property="og:title" content="Plan Calle Nueva 2028">
 <meta property="og:description" content="Todas las calles del Casco Urbano de La Plata renovadas en 8 años, sin subir un solo impuesto.">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#141414">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'%3E%3Crect width='60' height='60' fill='%23f2c200'/%3E%3Cpath d='M2 34 H58 V46 H2 Z M8 26 H20 V29 H8 Z M26 26 H38 V29 H26 Z M44 26 H56 V29 H44 Z' fill='%23141414'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#1d4ed8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'%3E%3Crect width='60' height='60' rx='14' fill='%232563eb'/%3E%3Cpath d='M12 46 C22 40 18 28 30 26 S44 16 48 12' fill='none' stroke='%23fff' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
 <style>
 :root {
-  --asfalto: #141414; --asfalto-2: #1f1f1d; --asfalto-ink: #f1f1ef; --asfalto-ink-2: #c9c7bf;
-  --hormigon: #ebe9e4; --hormigon-2: #dfddd7; --ink: #141414; --ink-2: #47453f;
-  --rojo: #c8342f; --rojo-2: #b42c28; --amarillo: #f2c200; --amarillo-2: #e3b500; --verde: #0b6e3a; --verde-2: #095c31;
+  --bg: #ffffff; --bg-2: #f4f7fc; --panel: #eaf0fb; --line: rgba(30, 58, 138, 0.12);
+  --ink: #0f1e3d; --ink-2: #55678a;
+  --blue: #2563eb; --blue-2: #1d4ed8; --blue-3: #1e3a8a; --sky: #dbeafe; --cyan: #0ea5e9;
+  --radius: 14px;
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; }
-body { font-family: "Hanken Grotesk", system-ui, sans-serif; color: var(--ink); background: var(--hormigon); line-height: 1.45; -webkit-font-smoothing: antialiased; }
+body { font-family: "Public Sans", system-ui, sans-serif; color: var(--ink); background: var(--bg); line-height: 1.5; -webkit-font-smoothing: antialiased; }
 a { color: inherit; }
-.wrap { max-width: 1240px; margin: 0 auto; padding: 0 24px; }
+.wrap { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+@media (max-width: 600px) { .wrap { padding: 0 16px; } }
 section { padding: 96px 0; scroll-margin-top: 64px; }
-h1, h2, h3 { letter-spacing: -0.035em; line-height: 1.02; font-weight: 700; }
-h1 { font-size: clamp(2.8rem, 1rem + 6.4vw, 6.4rem); }
-h2 { font-size: clamp(2.2rem, 1rem + 3.6vw, 4rem); max-width: 18ch; }
-h3 { font-size: 1.35rem; letter-spacing: -0.02em; }
-.lead { font-size: clamp(1.15rem, 1rem + 0.6vw, 1.5rem); line-height: 1.35; max-width: 46ch; }
-.big { font-size: clamp(2.6rem, 1rem + 4.2vw, 4.6rem); font-weight: 700; letter-spacing: -0.045em; line-height: 0.95; font-variant-numeric: tabular-nums; }
+h1, h2, h3 { letter-spacing: -0.025em; line-height: 1.08; font-weight: 800; }
+h1 { font-size: clamp(2.6rem, 1rem + 5.4vw, 5.4rem); }
+h2 { font-size: clamp(2rem, 1rem + 2.8vw, 3.4rem); max-width: 20ch; }
+h3 { font-size: 1.25rem; letter-spacing: -0.01em; font-weight: 700; }
+.lead { font-size: clamp(1.1rem, 1rem + 0.5vw, 1.4rem); line-height: 1.45; max-width: 48ch; color: var(--ink-2); }
+.big { font-size: clamp(2.4rem, 1rem + 3.6vw, 4rem); font-weight: 800; letter-spacing: -0.04em; line-height: 1; font-variant-numeric: tabular-nums; color: var(--blue-2); }
 .small { font-size: 0.92rem; }
-.grid { display: grid; gap: 4px; }
-@media (min-width: 900px) { .g2 { grid-template-columns: 1fr 1fr; } .g3 { grid-template-columns: repeat(3, 1fr); } }
-.tile { padding: 28px; }
-.btn { display: inline-flex; align-items: center; min-height: 52px; padding: 0 22px; font-weight: 700; text-decoration: none; }
+.muted { color: var(--ink-2); }
+.grid { display: grid; gap: 16px; }
+@media (min-width: 900px) { .g3 { grid-template-columns: repeat(3, 1fr); } }
+.tile { padding: 28px; border-radius: var(--radius); background: var(--bg-2); }
+.tile p:not(.big) { margin-top: 10px; }
+.btn { display: inline-flex; align-items: center; min-height: 50px; padding: 0 22px; font-weight: 700; text-decoration: none; border-radius: 999px; }
+.btn.primary { background: var(--blue); color: #fff; }
+.btn.primary:hover { background: var(--blue-2); }
+.btn.ghost { background: var(--sky); color: var(--blue-3); }
+.btn.ghost:hover { background: #cfe0fd; }
 
 /* Encabezado */
-header { position: sticky; top: 0; z-index: 10; background: var(--asfalto); color: var(--asfalto-ink); }
+header { position: sticky; top: 0; z-index: 10; background: rgba(255, 255, 255, 0.92); backdrop-filter: blur(10px); box-shadow: 0 1px 0 var(--line); }
 header .wrap { display: flex; align-items: center; gap: 24px; height: 64px; }
-.brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 1.05rem; text-decoration: none; white-space: nowrap; }
-nav { display: flex; gap: 20px; margin-left: auto; }
-nav a { text-decoration: none; color: var(--asfalto-ink-2); font-weight: 600; font-size: 0.95rem; }
-nav a:hover { color: var(--asfalto-ink); }
-header .btn { background: var(--amarillo); color: var(--asfalto); min-height: 42px; font-size: 0.95rem; }
-@media (max-width: 900px) { nav { display: none; } header .btn { margin-left: auto; } }
+.brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 1.05rem; text-decoration: none; white-space: nowrap; color: var(--blue-3); }
+nav { display: flex; gap: 22px; margin-left: auto; }
+nav a { text-decoration: none; color: var(--ink-2); font-weight: 600; font-size: 0.95rem; }
+nav a:hover { color: var(--blue-2); }
+header .btn { min-height: 40px; font-size: 0.92rem; padding: 0 18px; }
+@media (max-width: 960px) { nav { display: none; } header .btn { margin-left: auto; } }
+@media (max-width: 420px) { .brand span { display: none; } }
 
-/* Capítulos de color */
-.c-asfalto { background: var(--asfalto); color: var(--asfalto-ink); }
-.c-hormigon { background: var(--hormigon); }
-.c-amarillo { background: var(--amarillo); }
-.c-verde { background: var(--verde); color: #fff; }
-.c-rojo { background: var(--rojo); color: #fff; }
-.muted { color: var(--ink-2); }
-.c-asfalto .muted { color: var(--asfalto-ink-2); }
-.c-verde .muted, .c-rojo .muted { color: rgba(255, 255, 255, 0.82); }
+/* Portada */
+.hero { padding: 88px 0 0; background: linear-gradient(180deg, var(--bg-2), #fff 70%); overflow: hidden; }
+.hero h1 em { font-style: normal; color: var(--blue); }
+.hero .lead { margin-top: 24px; }
+.hero .ctas { margin-top: 32px; display: flex; gap: 10px; flex-wrap: wrap; }
+.hero-stats { margin-top: 64px; }
+.hero-stats .tile { background: #fff; box-shadow: 0 1px 2px rgba(15, 30, 61, 0.06), 0 8px 24px rgba(37, 99, 235, 0.08); }
+.route { display: block; width: 100%; height: 120px; margin-top: 40px; }
 
-.hero { padding: 88px 0 0; }
-.hero .lead { margin-top: 28px; color: var(--asfalto-ink-2); }
-.hero .ctas { margin-top: 36px; display: flex; gap: 8px; flex-wrap: wrap; }
-.hero .ctas .y { background: var(--amarillo); color: var(--asfalto); }
-.hero .ctas .y:hover { background: var(--amarillo-2); }
-.hero .ctas .g { background: var(--asfalto-2); color: var(--asfalto-ink); }
-.hero-stats { margin-top: 72px; }
-.hero-stats .tile { background: var(--asfalto-2); }
-.road { display: block; width: 100%; height: 72px; margin-top: 72px; }
-
+/* Bandas */
+.alt { background: var(--bg-2); }
+.blue { background: var(--blue-2); color: #fff; }
+.blue h2 { color: #fff; }
+.blue .lead, .blue .muted { color: #c7d7fb; }
 .facts { margin-top: 48px; }
-.facts .tile { background: var(--hormigon-2); }
-.facts p { margin-top: 10px; }
+.facts .tile { background: #fff; }
 
-.cost .tile { background: rgba(20, 20, 20, 0.07); }
-.cost .tile.dark { background: var(--asfalto); color: var(--asfalto-ink); }
-.cost .tile p { margin-top: 12px; }
-.cost .tile.dark .big { white-space: nowrap; font-size: clamp(2.2rem, 1rem + 3vw, 3.6rem); }
-.method { margin-top: 28px; max-width: 70ch; }
+.cost .tile.hl { background: var(--blue-2); color: #fff; }
+.cost .tile.hl .big { color: #fff; white-space: nowrap; font-size: clamp(2.1rem, 1rem + 2.8vw, 3.4rem); }
+.method { margin-top: 28px; max-width: 72ch; }
 
 /* Cronograma */
-.timeline { margin-top: 48px; display: grid; grid-template-columns: repeat(9, minmax(0, 1fr)); gap: 4px; }
-.timeline div { padding: 16px 10px; background: var(--verde-2); font-weight: 700; font-variant-numeric: tabular-nums; }
-.timeline div span { display: block; font-weight: 500; font-size: 0.82rem; opacity: 0.85; margin-top: 4px; }
-.timeline .prep { background: rgba(255, 255, 255, 0.16); }
-.timeline .fast { box-shadow: inset 0 -6px 0 var(--amarillo); }
+.timeline { margin-top: 48px; display: grid; grid-template-columns: repeat(9, minmax(0, 1fr)); gap: 8px; }
+.timeline div { padding: 16px 10px; border-radius: 10px; background: rgba(255, 255, 255, 0.12); font-weight: 800; font-variant-numeric: tabular-nums; }
+.timeline div span { display: block; font-weight: 500; font-size: 0.8rem; color: #c7d7fb; margin-top: 4px; }
+.timeline .prep { background: transparent; box-shadow: inset 0 0 0 2px rgba(255, 255, 255, 0.35); }
+.timeline .av, .timeline .mix { background: #fff; color: var(--blue-3); }
+.timeline .av span, .timeline .mix span { color: var(--ink-2); }
+.timeline .mix { background: linear-gradient(90deg, #fff 50%, #dbe6fd 50%); }
 @media (max-width: 700px) { .timeline { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.key { display: inline-block; width: 18px; height: 18px; border-radius: 5px; background: #fff; vertical-align: -3px; margin-right: 8px; }
 .plans { margin-top: 32px; }
-.plans .tile { background: var(--verde-2); }
-.plans .tile p { margin-top: 10px; }
-.key { display: inline-block; width: 22px; height: 6px; background: var(--amarillo); vertical-align: middle; margin-right: 8px; }
+.plans .tile { background: rgba(255, 255, 255, 0.1); }
+.plans .tile p { color: #dbe6fd; }
 
 /* Financiamiento */
-table { width: 100%; border-collapse: collapse; margin-top: 40px; font-variant-numeric: tabular-nums; }
-th, td { text-align: left; padding: 14px 12px; vertical-align: top; }
-th { font-size: 0.85rem; text-transform: none; font-weight: 600; opacity: 0.85; }
-tbody tr:nth-child(odd) { background: rgba(0, 0, 0, 0.12); }
-td.num, th.num { text-align: right; white-space: nowrap; }
-tfoot td { font-weight: 700; font-size: 1.1rem; background: var(--rojo-2); }
+.tablebox { margin-top: 40px; border-radius: var(--radius); overflow: hidden; background: var(--bg-2); }
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+th, td { text-align: left; padding: 14px 18px; vertical-align: top; }
+th { font-size: 0.85rem; font-weight: 700; color: var(--ink-2); background: var(--panel); }
+tbody tr:nth-child(even) { background: #fff; }
+td.num, th.num { text-align: right; white-space: nowrap; font-weight: 700; color: var(--blue-2); }
+td small { display: block; color: var(--ink-2); margin-top: 2px; }
+tfoot td { font-weight: 800; font-size: 1.1rem; background: var(--blue-2); color: #fff; }
+tfoot td.num { color: #fff; }
 @media (max-width: 700px) {
   thead { display: none; }
   table, tbody, tfoot, tr, td { display: block; width: 100%; }
-  tbody tr { padding: 6px 0; }
-  tbody td { padding: 6px 12px; }
+  tbody tr { padding: 8px 0; }
+  tbody td { padding: 4px 16px; }
   tbody td:first-child { font-weight: 700; }
-  tbody td.num { text-align: left; font-size: 1.3rem; font-weight: 700; }
+  tbody td.num { text-align: left; font-size: 1.3rem; }
   tfoot tr { display: flex; justify-content: space-between; }
   tfoot td { width: auto; }
 }
-.bar { margin-top: 32px; display: flex; height: 44px; }
-.bar div { display: flex; align-items: center; padding: 0 12px; font-weight: 700; font-size: 0.9rem; white-space: nowrap; overflow: hidden; }
-.notes { margin-top: 24px; max-width: 72ch; }
-.notes li { margin: 6px 0 0 18px; }
+.bar { margin-top: 24px; display: flex; height: 48px; border-radius: 999px; overflow: hidden; }
+.bar div { display: flex; align-items: center; padding: 0 16px; font-weight: 700; font-size: 0.9rem; white-space: nowrap; overflow: hidden; }
+.notes { margin-top: 24px; max-width: 74ch; }
+.notes li { margin: 8px 0 0 18px; }
+
+/* Inflación */
+.infl { margin-top: 32px; }
+.infl td.num { color: var(--ink); }
 
 /* Proyecto */
-.bill { margin-top: 40px; background: #fff; padding: clamp(24px, 4vw, 56px); max-width: 860px; }
-.bill h3 { font-size: 1.1rem; letter-spacing: 0; }
+.bill { margin-top: 40px; background: #fff; padding: clamp(24px, 4vw, 56px); max-width: 860px; border-radius: var(--radius); box-shadow: 0 1px 2px rgba(15, 30, 61, 0.06), 0 12px 32px rgba(37, 99, 235, 0.08); font-family: "Source Serif 4", Georgia, serif; font-size: 1.08rem; line-height: 1.65; }
+.bill h3 { font-family: "Public Sans", sans-serif; font-size: 1rem; letter-spacing: 0.02em; }
 .bill p { margin-top: 16px; max-width: 70ch; }
-.bill .declara { font-weight: 700; margin-top: 24px; }
-.bill .center { text-align: center; font-weight: 700; }
+.bill .declara { font-weight: 600; margin-top: 24px; }
+.bill .center { text-align: center; font-weight: 600; letter-spacing: 0.04em; }
 details { margin-top: 24px; }
-summary { cursor: pointer; font-weight: 700; min-height: 44px; display: flex; align-items: center; }
-
-/* Transparencia */
-.transp .tile { background: var(--asfalto-2); }
-.transp .tile p { margin-top: 10px; }
+summary { cursor: pointer; font-family: "Public Sans", sans-serif; font-weight: 700; color: var(--blue-2); min-height: 44px; display: flex; align-items: center; }
 
 /* Fuentes */
 .sources { margin-top: 32px; columns: 2 420px; column-gap: 40px; }
 .sources li { break-inside: avoid; margin: 0 0 14px 18px; }
-.sources a { font-weight: 600; }
+.sources a { font-weight: 600; color: var(--blue-2); }
 
-footer { background: var(--asfalto); color: var(--asfalto-ink-2); padding: 48px 0; }
+footer { background: var(--blue-3); color: #c7d7fb; padding: 48px 0; }
 footer .wrap { display: flex; flex-wrap: wrap; gap: 24px; justify-content: space-between; }
-footer strong { color: var(--asfalto-ink); }
+footer strong { color: #fff; }
 </style>
 </head>
 <body>
@@ -139,175 +144,216 @@ footer strong { color: var(--asfalto-ink); }
 <header>
   <div class="wrap">
     <a class="brand" href="#inicio">
-      <svg width="28" height="28" viewBox="0 0 60 60" aria-hidden="true"><rect width="60" height="60" fill="#f2c200"/><path d="M2 34 H58 V46 H2 Z M8 26 H20 V29 H8 Z M26 26 H38 V29 H26 Z M44 26 H56 V29 H44 Z" fill="#141414"/></svg>
-      Plan Calle Nueva 2028
+      <svg width="30" height="30" viewBox="0 0 60 60" aria-hidden="true"><rect width="60" height="60" rx="14" fill="#2563eb"/><path d="M12 46 C22 40 18 28 30 26 S44 16 48 12" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/></svg>
+      <span>Plan Calle Nueva 2028</span>
     </a>
     <nav aria-label="Secciones">
       <a href="#costo">Cuánto cuesta</a>
+      <a href="#en-marcha">En marcha</a>
       <a href="#plan">El plan</a>
       <a href="#financiamiento">De dónde sale la plata</a>
       <a href="#proyecto">El proyecto</a>
       <a href="#fuentes">Fuentes</a>
     </nav>
-    <a class="btn" href="dossier-plan-calle-nueva-2028.txt" download>Descargar el dossier</a>
+    <a class="btn primary" href="dossier-plan-calle-nueva-2028.txt" download>Descargar el dossier</a>
   </div>
 </header>
 
 <main id="inicio">
-  <!-- Hero: asfalto -->
-  <section class="c-asfalto hero">
+  <section class="hero">
     <div class="wrap">
-      <h1>Todas las calles del casco,<br>renovadas.</h1>
+      <h1>Todas las calles del casco,<br><em>renovadas.</em></h1>
       <p class="lead">Un plan para renovar las 3.500 cuadras del Casco Urbano de La Plata a partir de 2028, sin subir un solo impuesto y con cada cuadra y cada peso a la vista.</p>
       <div class="ctas">
-        <a class="btn y" href="#plan">Ver el plan</a>
-        <a class="btn g" href="#proyecto">Leer el proyecto de declaración</a>
+        <a class="btn primary" href="#plan">Ver el plan</a>
+        <a class="btn ghost" href="#proyecto">Leer el proyecto de declaración</a>
       </div>
       <div class="grid g3 hero-stats">
         <div class="tile"><p class="big">437 km</p><p class="muted">de calles, avenidas y diagonales en el casco</p></div>
-        <div class="tile"><p class="big">$80 M</p><p class="muted">renovar una cuadra de 120 × 8 m con carpeta asfáltica nueva</p></div>
-        <div class="tile"><p class="big">8 años</p><p class="muted">de 2028 a 2035, 437 cuadras por año</p></div>
+        <div class="tile"><p class="big">$82 M</p><p class="muted">renovar una cuadra de 120 × 8 m con carpeta asfáltica nueva</p></div>
+        <div class="tile"><p class="big">8 años</p><p class="muted">de 2028 a 2035: primero las avenidas, después el resto de las calles</p></div>
       </div>
     </div>
-    <svg class="road" viewBox="0 0 1200 72" preserveAspectRatio="none" aria-hidden="true">
-      <rect x="0" y="0" width="1200" height="72" fill="#1f1f1d"/>
-      <g fill="#f2c200"><rect x="20" y="32" width="90" height="8"/><rect x="170" y="32" width="90" height="8"/><rect x="320" y="32" width="90" height="8"/><rect x="470" y="32" width="90" height="8"/><rect x="620" y="32" width="90" height="8"/><rect x="770" y="32" width="90" height="8"/><rect x="920" y="32" width="90" height="8"/><rect x="1070" y="32" width="90" height="8"/></g>
+    <svg class="route" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 96 C180 96 220 40 400 44 S640 104 820 70 S1060 18 1200 30" fill="none" stroke="#dbeafe" stroke-width="18" stroke-linecap="round"/>
+      <path d="M0 96 C180 96 220 40 400 44 S640 104 820 70 S1060 18 1200 30" fill="none" stroke="#2563eb" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="400" cy="44" r="9" fill="#fff" stroke="#2563eb" stroke-width="4"/>
+      <circle cx="820" cy="70" r="9" fill="#fff" stroke="#2563eb" stroke-width="4"/>
     </svg>
   </section>
 
-  <!-- El problema: hormigón -->
-  <section class="c-hormigon">
+  <section class="alt">
     <div class="wrap">
       <h2>El problema no es de una cuadra. Es de todo el casco.</h2>
-      <p class="lead muted" style="margin-top:20px">Alrededor de algunas plazas hay asfalto nuevo. A pocas cuadras, los pozos rompen trenes delanteros, frenan los colectivos y complican la vida diaria.</p>
+      <p class="lead" style="margin-top:20px">Alrededor de algunas plazas hay asfalto nuevo. A pocas cuadras, los pozos rompen trenes delanteros, frenan los colectivos y complican la vida diaria.</p>
       <div class="grid g3 facts">
         <div class="tile"><p class="big">3.500</p><p>cuadras, entre las avenidas 31, 32, 72 y 122.</p></div>
         <div class="tile"><p class="big">4,2 M</p><p>de metros cuadrados de calzada para renovar.</p></div>
-        <div class="tile"><p class="big">500</p><p>cuadras con carpeta nueva licitó el municipio en 2026, para todo el partido.</p></div>
+        <div class="tile"><p class="big">500</p><p>cuadras con carpeta nueva licitó el municipio para 2027, en todo el partido.</p></div>
       </div>
     </div>
   </section>
 
-  <!-- Costo: amarillo -->
-  <section id="costo" class="c-amarillo cost">
+  <section id="costo" class="cost">
     <div class="wrap">
       <h2>Cuánto cuesta, con números oficiales</h2>
-      <div class="grid g3" style="margin-top:48px">
-        <div class="tile"><p class="big">$80 M</p><p>una cuadra de calle (120 × 8 m): fresado, riego y carpeta asfáltica nueva de 6 cm.</p></div>
-        <div class="tile"><p class="big">$163 M</p><p>una cuadra de avenida (120 × 14 m), con carpeta de 7 cm.</p></div>
-        <div class="tile dark"><p class="big">$412.000 M</p><p>todo el Casco Urbano, con 10% de contingencias. Rango: $291.000 a $503.000 millones.</p></div>
+      <p class="lead" style="margin-top:20px">Todo en pesos de octubre de 2026, el último índice del costo de la construcción publicado por el INDEC.</p>
+      <div class="grid g3" style="margin-top:40px">
+        <div class="tile"><p class="big">$82 M</p><p>una cuadra de calle (120 × 8 m): fresado, riego y carpeta asfáltica nueva de 6 cm.</p></div>
+        <div class="tile"><p class="big">$166 M</p><p>una cuadra de avenida (120 × 14 m), con carpeta de 7 cm.</p></div>
+        <div class="tile hl"><p class="big">$420.000 M</p><p>todo el Casco Urbano, con 10% de contingencias. Rango: $297.000 a $513.000 millones.</p></div>
       </div>
-      <p class="method small">
-        Precio de $83.800 por m²: cómputo oficial de la Municipalidad de La Plata (febrero de 2023: carpeta de 6 cm, riego y fresado, con gastos
-        generales, beneficio e impuestos) actualizado con el Índice del Costo de la Construcción del INDEC. Superficie medida sobre OpenStreetMap:
-        calles de 8 m y avenidas y diagonales de 14 m. Valores de 2026, actualizables al licitar. No incluye desagües ni veredas.
+      <p class="method small muted">
+        Precio de $85.500 por m²: cómputo oficial de la Municipalidad de La Plata (febrero de 2023: carpeta de 6 cm, riego y fresado, con gastos
+        generales, beneficio e impuestos) actualizado por el Índice del Costo de la Construcción del INDEC hasta octubre de 2026 (×8,24).
+        Superficie medida sobre OpenStreetMap: calles de 8 m y avenidas y diagonales de 14 m. No incluye desagües ni veredas.
       </p>
+      <div class="tablebox infl">
+        <table>
+          <thead><tr><th>Valor de origen</th><th>Fecha</th><th>Actualización</th><th class="num">A octubre de 2026</th></tr></thead>
+          <tbody>
+            <tr><td>Cómputo municipal de La Plata (fresado + carpeta + riego)</td><td>febrero de 2023</td><td>ICC × 8,24</td><td class="num">$85.500/m²</td></tr>
+            <tr><td>Contrato de CABA, Parque Carrasco (contraste)</td><td>junio de 2026</td><td>ICC × 1,080</td><td class="num">$71.100/m²</td></tr>
+            <tr><td>Presupuesto municipal 2026 (Ente, Concejo)</td><td>año 2026</td><td>ICC × 1,080</td><td class="num">ver financiamiento</td></tr>
+            <tr><td>Presupuesto municipal 2027 (secretarías, Cultura)</td><td>año 2027</td><td>÷ 1,159</td><td class="num">ver financiamiento</td></tr>
+            <tr><td>Primera etapa del Plan de Mantenimiento Urbano</td><td>marzo de 2025</td><td>ICC × 1,47 (estimado)</td><td class="num">≈ $173.000 M</td></tr>
+            <tr><td>Licitaciones 40 a 44/2026 (Plan de Mantenimiento Urbano 2027)</td><td>noviembre de 2026</td><td>vigentes</td><td class="num">$79.197 M</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small muted" style="margin-top:12px;max-width:72ch">Un presupuesto anual está, en promedio, a precios de mitad de año. El de 2027 crece un 25,2% sobre el de 2026; se lo pasa a pesos de octubre de 2026 para que costos y recursos estén en la misma moneda y la cobertura no se infle.</p>
     </div>
   </section>
 
-  <!-- Plan: verde -->
-  <section id="plan" class="c-verde">
+  <section id="en-marcha" class="alt">
     <div class="wrap">
-      <h2>El plan: desde 2028, cuadra por cuadra</h2>
-      <p class="lead muted" style="margin-top:20px">Ocho años con recursos municipales. Cuatro, si la Provincia cofinancia.</p>
-      <div class="timeline" aria-label="Cronograma 2027 a 2035">
-        <div class="prep">2027<span>Proyecto y licitación</span></div>
-        <div class="fast">2028<span>437 cuadras</span></div>
-        <div class="fast">2029<span>437 cuadras</span></div>
-        <div class="fast">2030<span>437 cuadras</span></div>
-        <div class="fast">2031<span>437 cuadras</span></div>
-        <div>2032<span>437 cuadras</span></div>
-        <div>2033<span>437 cuadras</span></div>
-        <div>2034<span>437 cuadras</span></div>
-        <div>2035<span>437 cuadras</span></div>
+      <h2>Lo que ya está en marcha</h2>
+      <p class="lead" style="margin-top:20px">El plan no arranca de cero ni repite obras: parte de lo que el municipio ya contrató y licitó.</p>
+      <div class="tablebox">
+        <table>
+          <thead><tr><th>Obra</th><th>Estado a diciembre de 2026</th><th class="num">Presupuesto oficial</th></tr></thead>
+          <tbody>
+            <tr><td>Plan de Obras y Mantenimiento Urbano, primera etapa<small>600 cuadras con carpeta, 400 con cordón cuneta y 1.000 de tierra en todo el partido; seis zonas, cada una con un sector del casco</small></td><td>Contratos del 18/03/2025, plazo de 18 meses. Sin balance público.</td><td class="num">$117.325 M<small>≈ $173.000 M de hoy</small></td></tr>
+            <tr><td>40/2026 · Pavimentación urbana, casco norte y sur y localidades<small>Fresado y carpeta, bacheo, calles de tierra y pluviales</small></td><td>Sobres abiertos el 2/12/2026, 7 ofertas</td><td class="num">$38.096 M</td></tr>
+            <tr><td>44/2026 · Avenidas primarias<small>25 avenidas, 8 diagonales y 4 bulevares; carpeta en 500 cuadras</small></td><td>Sobres abiertos el 2/12/2026, 6 ofertas</td><td class="num">$19.050 M</td></tr>
+            <tr><td>43/2026 · Conservación vial e hidráulica<small>Bacheo, desagües, sumideros y tapas</small></td><td>Sobres abiertos el 2/12/2026, 7 ofertas</td><td class="num">$10.712 M</td></tr>
+            <tr><td>41/2026 y 42/2026 · Sumideros y calles de tierra</td><td>Por abrir</td><td class="num">$11.339 M</td></tr>
+          </tbody>
+          <tfoot><tr><td colspan="2">Plan de Mantenimiento Urbano 2027 (40 a 44/2026), sin adjudicar todavía</td><td class="num">$79.197 M</td></tr></tfoot>
+        </table>
       </div>
-      <p class="small muted" style="margin-top:12px"><span class="key"></span>Con cofinanciamiento provincial, todo se termina en 2031: 874 cuadras por año.</p>
-      <div class="grid g3 plans">
-        <div class="tile"><h3>2027: preparar</h3><p>Relevamiento público del estado de cada cuadra, proyecto ejecutivo por zonas, pliegos y primera licitación.</p></div>
-        <div class="tile"><h3>2028–2035: renovar</h3><p>437 cuadras y $51.500 millones por año. Por zonas, empezando por las cuadras más rotas y las de más tránsito y colectivos.</p></div>
-        <div class="tile"><h3>2028–2031: acelerado</h3><p>874 cuadras y $103.000 millones por año, sumando un convenio de cofinanciamiento con la Provincia.</p></div>
+      <div class="grid g3" style="margin-top:24px">
+        <div class="tile" style="background:#fff"><h3>Avenidas del casco en la 44/2026</h3><p class="muted">1, 7, 13, 19, 25, 31, 32, 38, 44, 51, 52, 53, 60, 66, 72, 120 y 122; diagonales 73 a 80 y bulevares 81 a 84. Los tramos todavía no están publicados.</p></div>
+        <div class="tile" style="background:#fff"><h3>Lo que ya se hizo se descuenta</h3><p class="muted">El relevamiento de 2027 registra cada cuadra que recibió o reciba carpeta nueva por estos contratos, y esa cuadra sale del plan. Cada 100 cuadras de avenida renovadas restan unos $16.600 millones.</p></div>
+        <div class="tile" style="background:#fff"><h3>Las mismas zonas</h3><p class="muted">El plan usa la misma división del casco en la avenida 52 (norte y sur) que las licitaciones vigentes, para licitar cada etapa dentro del esquema actual.</p></div>
       </div>
+      <p class="small muted" style="margin-top:20px;max-width:72ch">Se pide a la Secretaría de Planeamiento, Obras y Servicios Públicos el detalle de tramos de las licitaciones 40 y 44/2026 dentro del casco y el balance de la primera etapa, para ajustar el total.</p>
     </div>
   </section>
 
-  <!-- Financiamiento: rojo -->
-  <section id="financiamiento" class="c-rojo">
+  <section id="plan" class="blue">
+    <div class="wrap">
+      <h2>El plan: primero las avenidas, después cada calle</h2>
+      <p class="lead" style="margin-top:20px">Ocho años con recursos municipales. Cuatro, si la Provincia cofinancia.</p>
+      <div class="timeline" aria-label="Cronograma 2027 a 2035">
+        <div class="prep">2027<span>Relevamiento y licitación</span></div>
+        <div class="av">2028<span>Avenidas</span></div>
+        <div class="av">2029<span>Avenidas</span></div>
+        <div class="av">2030<span>Avenidas</span></div>
+        <div class="mix">2031<span>Avenidas y calles</span></div>
+        <div>2032<span>Calles con colectivo</span></div>
+        <div>2033<span>Resto de las calles</span></div>
+        <div>2034<span>Resto de las calles</span></div>
+        <div>2035<span>Resto de las calles</span></div>
+      </div>
+      <p class="small muted" style="margin-top:14px"><span class="key"></span>Red principal: avenidas, diagonales y bulevares. Con cofinanciamiento provincial, la red principal se termina a mediados de 2029 y todo el casco en 2031.</p>
+      <div class="grid g3 plans">
+        <div class="tile"><h3>Etapa 1: la red principal</h3><p>Avenidas, diagonales y bulevares: unas 950 cuadras y $181.500 millones. Por ahí pasan los colectivos, el tránsito pesado y las ambulancias. De 2028 a mediados de 2031, unas 275 cuadras por año.</p></div>
+        <div class="tile"><h3>Etapa 2: calles con colectivo</h3><p>Las calles con recorridos de colectivo y las que dan acceso a hospitales y escuelas, según el mapa que se arma en 2027.</p></div>
+        <div class="tile"><h3>Etapa 3: el resto</h3><p>Las demás calles, de peor a mejor estado. Etapas 2 y 3: unas 2.550 cuadras y $238.900 millones, unas 560 cuadras por año hasta 2035.</p></div>
+      </div>
+      <p class="small muted" style="margin-top:20px;max-width:72ch">$52.500 millones por año durante 8 años; con la Provincia, $105.000 millones por año durante 4. Una cuadra de avenida cuesta el doble que una de calle: por eso la etapa 1 avanza menos cuadras por año.</p>
+    </div>
+  </section>
+
+  <section id="financiamiento">
     <div class="wrap">
       <h2>De dónde sale la plata</h2>
-      <p class="lead muted" style="margin-top:20px">Sin nuevos impuestos y sin tocar Salud, Educación ni Seguridad. El municipio maneja $578.738 millones en 2027.</p>
-      <table>
-        <thead><tr><th>Reasignación (por año)</th><th>Partida de origen</th><th class="num">Monto</th></tr></thead>
-        <tbody>
-          <tr><td>Dejar de cubrir con remesas al Ente Municipal de La Plata</td><td>$6.019 M en 2026, de los que $4.685 M son remesas (Ord. 12.686)</td><td class="num">$4.685 M</td></tr>
-          <tr><td>Reducir un 35% las estructuras políticas</td><td>Secretaría General, Jefatura de Gabinete, Privada, Relaciones con la Comunidad e Internacionales: $62.193 M en 2027</td><td class="num">$21.768 M</td></tr>
-          <tr><td>Reducir a la mitad festivales, recitales masivos y pauta no esencial</td><td>Cultura: $10.711 M en 2027</td><td class="num">$5.356 M</td></tr>
-          <tr><td>Fusionar áreas administrativas superpuestas</td><td>Economía Popular, Coordinación y Modernización: $7.361 M en 2027</td><td class="num">$3.680 M</td></tr>
-          <tr><td>Reducir un 30% el gasto del Concejo Deliberante</td><td>$6.278 M en 2026</td><td class="num">$1.883 M</td></tr>
-        </tbody>
-        <tfoot><tr><td colspan="2">Total de reasignaciones</td><td class="num">$37.372 M</td></tr></tfoot>
-      </table>
-      <div class="bar" role="img" aria-label="Financiamiento del plan a 8 años: 73% reasignaciones, 27% partida vial vigente">
-        <div style="flex:73;background:var(--asfalto);color:#fff">73% reasignaciones</div>
-        <div style="flex:27;background:var(--amarillo);color:var(--asfalto)">27% partida vial</div>
+      <p class="lead" style="margin-top:20px">Sin nuevos impuestos y sin tocar Salud, Educación ni Seguridad. Montos por año, en pesos de octubre de 2026.</p>
+      <div class="tablebox">
+        <table>
+          <thead><tr><th>Reasignación</th><th>Partida de origen (valor nominal)</th><th class="num">Por año</th></tr></thead>
+          <tbody>
+            <tr><td>Dejar de cubrir con remesas al Ente Municipal de La Plata</td><td>$4.685 M de remesas en 2026 (Ord. 12.686), $5.061 M a octubre de 2026</td><td class="num">$5.061 M</td></tr>
+            <tr><td>Reducir un 35% las estructuras políticas</td><td>Secretaría General, Jefatura de Gabinete, Privada, Relaciones con la Comunidad e Internacionales: $62.193 M en 2027, $53.667 M a octubre de 2026</td><td class="num">$18.784 M</td></tr>
+            <tr><td>Reducir a la mitad festivales, recitales masivos y pauta no esencial</td><td>Cultura: $10.711 M en 2027, $9.243 M a octubre de 2026</td><td class="num">$4.621 M</td></tr>
+            <tr><td>Fusionar áreas administrativas superpuestas</td><td>Economía Popular, Coordinación y Modernización: $7.361 M en 2027, $6.352 M a octubre de 2026</td><td class="num">$3.176 M</td></tr>
+            <tr><td>Reducir un 30% el gasto del Concejo Deliberante</td><td>$6.278 M en 2026, $6.782 M a octubre de 2026</td><td class="num">$2.035 M</td></tr>
+          </tbody>
+          <tfoot><tr><td colspan="2">Total de reasignaciones</td><td class="num">$33.677 M</td></tr></tfoot>
+        </table>
+      </div>
+      <div class="bar" role="img" aria-label="Financiamiento del plan a 8 años: 64% reasignaciones, 36% partida vial vigente">
+        <div style="flex:64;background:var(--blue-2);color:#fff">64% reasignaciones</div>
+        <div style="flex:36;background:var(--sky);color:var(--blue-3)">36% partida vial</div>
       </div>
       <ul class="notes small muted">
-        <li>Las reasignaciones cubren el 73% del plan a 8 años ($51.500 M por año).</li>
-        <li>El 27% restante ($14.144 M por año) sale de la partida vial que ya existe: el 18% de los $79.197 M licitados en 2026. El resto sigue para los barrios fuera del casco.</li>
-        <li>El plan acelerado a 4 años necesita unos $65.660 M más por año: es lo que se propone cofinanciar con la Provincia.</li>
+        <li>Las reasignaciones cubren el 64% del plan a 8 años ($52.500 M por año).</li>
+        <li>El 36% restante ($18.823 M por año) sale de la partida vial que ya existe: el 24% del Plan de Mantenimiento Urbano 2027 ($79.197 M). El resto sigue para los barrios fuera del casco.</li>
+        <li>El plan acelerado a 4 años necesita unos $71.300 M más por año: es lo que se propone cofinanciar con la Provincia.</li>
       </ul>
     </div>
   </section>
 
-  <!-- Transparencia: asfalto -->
-  <section class="c-asfalto transp">
+  <section class="alt">
     <div class="wrap">
       <h2>Cada cuadra, a la vista</h2>
       <div class="grid g3" style="margin-top:48px">
-        <div class="tile"><h3>Qué cuadra y cuándo</h3><p>Un mapa público con las cuadras licitadas, en obra y terminadas, actualizado cada semana.</p></div>
-        <div class="tile"><h3>A qué precio</h3><p>El precio por m² adjudicado en cada licitación y lo certificado en cada cuadra.</p></div>
-        <div class="tile"><h3>Con qué calidad</h3><p>Ensayos de la carpeta (espesor y compactación) y garantía de la empresa por cuadra.</p></div>
+        <div class="tile" style="background:#fff"><h3>Qué cuadra y cuándo</h3><p class="muted">Un mapa público con las cuadras licitadas, en obra y terminadas, actualizado cada semana.</p></div>
+        <div class="tile" style="background:#fff"><h3>A qué precio</h3><p class="muted">El precio por m² adjudicado en cada licitación y lo certificado en cada cuadra.</p></div>
+        <div class="tile" style="background:#fff"><h3>Con qué calidad</h3><p class="muted">Ensayos de la carpeta (espesor y compactación) y garantía de la empresa por cuadra.</p></div>
       </div>
     </div>
   </section>
 
-  <!-- Proyecto: hormigón -->
-  <section id="proyecto" class="c-hormigon">
+  <section id="proyecto">
     <div class="wrap">
       <h2>El proyecto de declaración</h2>
-      <p class="lead muted" style="margin-top:20px">Para la Honorable Cámara de Diputados de la Provincia de Buenos Aires.</p>
+      <p class="lead" style="margin-top:20px">Para la Honorable Cámara de Diputados de la Provincia de Buenos Aires.</p>
       <article class="bill">
         <p class="center">PROYECTO DE DECLARACIÓN</p>
         <p>La Honorable Cámara de Diputados de la Provincia de Buenos Aires</p>
         <p class="declara">DECLARA:</p>
-        <p>Que vería con agrado que el Poder Ejecutivo Provincial, a través del Ministerio de Infraestructura y Servicios Públicos y de la Dirección de Vialidad de la Provincia de Buenos Aires, celebre con la Municipalidad de La Plata un convenio de cofinanciamiento del “Plan Calle Nueva 2028”, destinado a la renovación integral de las calles del Casco Urbano de la ciudad de La Plata, comprendido entre las avenidas 31, 32, 72 y 122, mediante fresado y carpeta asfáltica nueva, con el objetivo de ejecutarlo en cuatro (4) años a partir de 2028, en lugar de los ocho (8) años que permite el financiamiento municipal, y con un tablero público de seguimiento de cada cuadra intervenida.</p>
+        <p>Que vería con agrado que el Poder Ejecutivo Provincial, a través del Ministerio de Infraestructura y Servicios Públicos y de la Dirección de Vialidad de la Provincia de Buenos Aires, celebre con la Municipalidad de La Plata un convenio de cofinanciamiento del “Plan Calle Nueva 2028”, destinado a la renovación integral de las calles del Casco Urbano de la ciudad de La Plata, comprendido entre las avenidas 31, 32, 72 y 122, mediante fresado y carpeta asfáltica nueva, con el objetivo de ejecutarlo en cuatro (4) años a partir de 2028, en lugar de los ocho (8) años que permite el financiamiento municipal, priorizando la red principal de avenidas, diagonales y bulevares, y con un tablero público de seguimiento de cada cuadra intervenida.</p>
         <details>
           <summary>Leer los fundamentos</summary>
           <h3 style="margin-top:16px">FUNDAMENTOS</h3>
           <p>Señor Presidente:</p>
           <p>El presente Proyecto de Declaración propone una solución estructural, medible y financieramente sustentable al deterioro acumulado de las calles del Casco Urbano de la ciudad de La Plata, capital de la Provincia de Buenos Aires.</p>
           <p>El Casco Urbano tiene unos 437 kilómetros de calles, avenidas y diagonales, equivalentes a unas 3.500 cuadras y a 4,21 millones de metros cuadrados de calzada. Sobre esa traza circulan a diario el transporte público, la actividad administrativa de los tres poderes del Estado provincial, la comunidad universitaria de la Universidad Nacional de La Plata y cientos de miles de vecinos de toda la región capital.</p>
-          <p>Con los precios del cómputo oficial de la Municipalidad de La Plata actualizados por el Índice del Costo de la Construcción del INDEC, renovar una cuadra tipo de 120 metros por 8 metros con fresado y carpeta asfáltica nueva cuesta unos $80 millones, y el Casco Urbano completo, unos $412.000 millones a valores de 2026.</p>
-          <p>La Municipalidad puede financiar un plan de ocho años (unas 437 cuadras y $51.500 millones por año) reasignando partidas no prioritarias de su presupuesto, sin crear tributos, y complementando con una parte de su partida vial vigente. Para completar la obra en cuatro años, como corresponde a la urgencia del problema, se necesitan unos $65.660 millones anuales adicionales, que esta Honorable Cámara propone cofinanciar desde la Provincia mediante un convenio específico.</p>
+          <p>Con los precios del cómputo oficial de la Municipalidad de La Plata actualizados por el Índice del Costo de la Construcción del INDEC, renovar una cuadra tipo de 120 metros por 8 metros con fresado y carpeta asfáltica nueva cuesta unos $82 millones, y el Casco Urbano completo, unos $420.000 millones a valores de octubre de 2026.</p>
+          <p>El plan renueva primero la red principal de avenidas, diagonales y bulevares, por donde circulan el transporte público, el tránsito pesado y los servicios de emergencia, y luego el resto de las calles. La Municipalidad puede financiar un plan de ocho años ($52.500 millones por año, unas 437 cuadras por año en promedio) reasignando partidas no prioritarias de su presupuesto, sin crear tributos, y complementando con una parte de su partida vial vigente. Para completar la obra en cuatro años, como corresponde a la urgencia del problema, se necesitan unos $71.300 millones anuales adicionales, que esta Honorable Cámara propone cofinanciar desde la Provincia mediante un convenio específico.</p>
           <p>Se propicia, además, que toda inversión del plan cuente con un tablero público de seguimiento geolocalizado, detallando cuadras intervenidas, precios unitarios adjudicados y certificados de calidad de obra.</p>
           <p>Por los motivos expuestos, solicito a mis pares el acompañamiento del presente Proyecto de Declaración.</p>
         </details>
       </article>
-      <p style="margin-top:24px"><a class="btn" style="background:var(--asfalto);color:var(--asfalto-ink)" href="dossier-plan-calle-nueva-2028.txt" download>Descargar el dossier completo</a></p>
+      <p style="margin-top:28px"><a class="btn primary" href="dossier-plan-calle-nueva-2028.txt" download>Descargar el dossier completo</a></p>
     </div>
   </section>
 
-  <!-- Fuentes: hormigón claro -->
-  <section id="fuentes" class="c-hormigon" style="background:var(--hormigon-2)">
+  <section id="fuentes" class="alt">
     <div class="wrap">
       <h2>Fuentes</h2>
-      <p class="muted" style="margin-top:16px;max-width:70ch">Cada número sale de un documento público. Valores de 2026, a actualizar por el Índice del Costo de la Construcción al momento de licitar.</p>
+      <p class="muted" style="margin-top:16px;max-width:70ch">Cada número sale de un documento público. Todo está actualizado a octubre de 2026 por el Índice del Costo de la Construcción y se vuelve a actualizar al licitar.</p>
       <ol class="sources">
         <li>Municipalidad de La Plata — Cómputo y Presupuesto Oficial, Zona 2 (mes base febrero de 2023). Carpeta de 6 cm, riego de imprimación y fresado.</li>
         <li><a href="https://www.laplata.gob.ar:8080/web-central/uploads/archivos/8946061178553468777.pdf">Municipalidad de La Plata — Anexo II, Planilla de Oferta</a> (espesores de carpeta habituales).</li>
-        <li><a href="https://www.indec.gob.ar/Nivel4/Tema/3/5/33">INDEC — Índice del Costo de la Construcción</a> (actualización de precios a septiembre de 2026).</li>
+        <li><a href="https://www.indec.gob.ar/uploads/informesdeprensa/icc_11_266E108A19A1.pdf">INDEC — Índice del Costo de la Construcción, octubre de 2026</a> (publicado el 17/11/2026).</li>
         <li><a href="https://documentosboletinoficial.buenosaires.gob.ar/publico/PE-DIS-MMIGC-DGO-22-26-ANX.pdf">GCABA — Contrato “Parque Carrasco – Etapa 2”, junio de 2026</a> (precio de contraste: carpeta CAC D19 de 7 cm).</li>
         <li><a href="https://www.laplata1.com/2026-10-27/alak-destinara-mas-de-38-mil-millones-para-obras-de-pavimentacion-y-mejoras-en-las-calles-de-la-plata-126870/">Licitación Pública N° 40/2026, pavimentación urbana ($38.096 M)</a></li>
         <li><a href="https://www.puntocapitalnoticias.com/la-plata-licita-obras-por-mas-de-19-000-millones-para-pavimentar-25-avenidas/">Licitación Pública N° 44/2026, 25 avenidas y carpeta en 500 cuadras ($19.049,6 M)</a></li>
+        <li><a href="https://www.0221.com.ar/la-plata/avanza-el-millonario-plan-obras-la-plata-asfaltar-25-venidas-y-mejorar-el-mantenimiento-urbano-n138441">Plan de Mantenimiento Urbano 2027: apertura de sobres de las licitaciones 40, 43 y 44/2026</a> (0221, 2/12/2026) y <a href="https://www.0221.com.ar/la-plata/cuales-son-las-avenidas-diagonales-y-los-bulevares-la-plata-que-seran-asfaltados-2027-n138469">listado de avenidas, diagonales y bulevares</a>.</li>
+        <li><a href="https://www.0221.com.ar/la-plata/cuales-son-y-cuanto-cobraran-las-empresas-que-mantendran-las-calles-la-plata-n106822">Primera etapa del Plan de Obras y Mantenimiento Urbano: contratos y montos por zona</a> (0221, 18/03/2025).</li>
         <li><a href="https://sibom.slyt.gba.gob.ar/bulletins/14010/contents/2319862">Ordenanza N° 12.686 — Presupuesto Municipal 2026</a> (Ente Municipal y Concejo Deliberante).</li>
         <li><a href="https://www.0221.com.ar/la-plata-ya-tiene-presupuesto-2027-y-casi-la-mitad-se-destinara-al-area-obras-y-servicios-publicos-n137510">Proyecto de Presupuesto 2027, desglose por secretaría</a></li>
         <li><a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> — longitud de calles del casco (© colaboradores de OpenStreetMap, ODbL).</li>

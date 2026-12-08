@@ -4,20 +4,23 @@ Renovación integral de las calles del Casco Urbano de La Plata
 Versión corregida — diciembre de 2026
 ================================================================================
 
-Todos los montos están en pesos de 2026 (precios de septiembre de 2026 para obra vial; presupuestos municipales
-2026 y 2027). Se actualizan por el Índice del Costo de la Construcción (INDEC) al momento de licitar.
+Todos los montos están en pesos de octubre de 2026, el último Índice del Costo de la Construcción (ICC) publicado
+por el INDEC (17 de noviembre de 2026). Los precios y presupuestos de fechas anteriores se actualizaron a esa fecha
+(ver la sección 3.1). Al licitar se vuelven a actualizar por el ICC.
 
 --------------------------------------------------------------------------------
 1. RESUMEN EJECUTIVO
 --------------------------------------------------------------------------------
 - Objetivo: renovar el 100% de las calles del Casco Urbano de La Plata (perímetro de las avenidas 31, 32, 72 y 122)
   con fresado y carpeta asfáltica nueva, a partir de 2028.
-- Plan principal: 8 años (2028–2035), unas 437 cuadras por año y unos $51.500 millones anuales.
-- Plan acelerado: 4 años (2028–2031), unas 874 cuadras por año y unos $103.000 millones anuales, con cofinanciamiento
+- Plan principal: 8 años (2028–2035), unos $52.500 millones anuales. Primero la red principal (avenidas, diagonales
+  y bulevares, 2028–2031) y después el resto de las calles (2031–2035); en promedio, 437 cuadras por año.
+- Plan acelerado: 4 años (2028–2031), unas 874 cuadras por año y unos $105.000 millones anuales, con cofinanciamiento
   de la Provincia de Buenos Aires (ver Proyecto de Declaración).
 - Financiamiento del plan principal, sin nuevos impuestos: reasignación de partidas no prioritarias del Presupuesto
-  Municipal ($37.372 millones por año, 73% del costo anual) y el 27% restante ($14.144 millones por año) desde la
-  partida vial vigente (equivale al 18% del paquete vial municipal licitado en 2026).
+  Municipal ($33.677 millones por año, 64% del costo anual) y el 36% restante ($18.823 millones por año) desde la
+  partida vial vigente (equivale al 24% del Plan de Mantenimiento Urbano 2027, licitado en 2026).
+- Punto de partida: lo ya licitado para 2027 (licitaciones 40 a 44/2026) se descuenta del plan (sección 5).
 - Transparencia: tablero público, cuadra por cuadra, con lo licitado, lo ejecutado y los precios adjudicados.
 
 --------------------------------------------------------------------------------
@@ -35,94 +38,188 @@ Corrección respecto de la versión anterior: se habían estimado 2.350 cuadras,
 cuadrícula del casco tiene bastante más; aun sin el sector entre la avenida 1 y la 122, son unos 382 km.
 
 --------------------------------------------------------------------------------
-3. PRECIOS UNITARIOS (SEPTIEMBRE DE 2026)
+3. PRECIOS UNITARIOS (OCTUBRE DE 2026)
 --------------------------------------------------------------------------------
 Fuente principal: Cómputo y Presupuesto Oficial de la Municipalidad de La Plata, Zona 2 (mes base febrero de 2023),
 actualizado por el ICC del INDEC.
 
-Ítem                                           Costo-costo feb. 2023   Precio final feb. 2023*   Sep. 2026 (×8,1)
+Ítem                                           Costo-costo feb. 2023   Precio final feb. 2023*   Oct. 2026 (×8,24)
 Carpeta de concreto asfáltico 6 cm             $5.601,66 / m²          $9.233 / m²
 Riego de imprimación                           $288,27 / m²            $475 / m²
 Fresado de carpeta existente 5 cm              $407,72 / m²            $672 / m²
-FRESADO + CARPETA 6 CM + RIEGO                                         $10.380 / m²              ≈ $83.800 / m²
+FRESADO + CARPETA 6 CM + RIEGO                                         $10.380 / m²              ≈ $85.500 / m²
 
 * Precio final = costo × 1,648, el mismo coeficiente del cómputo oficial: gastos generales 15%, gastos financieros 2%,
   beneficio 10%, IVA + IIBB + impuesto al cheque 25,95% y honorarios 1,6%.
-Factor ICC (INDEC, Gran Buenos Aires): febrero–diciembre de 2023 ≈ ×2,77 (estimado), 2024 +91,4%, 2025 +22,9%,
-enero–septiembre de 2026 +23,9% → ≈ ×8,1. Rango resultante: $78.700 a $89.200 por m².
+Rango resultante: $80.300 a $91.000 por m².
 
 Contraste: contrato del Gobierno de la Ciudad de Buenos Aires "Parque Carrasco – Etapa 2" (junio de 2026):
-carpeta CAC D19 de 7 cm a $65.828,81/m² (2.164 m²) y fresado de 4 cm a $23.351,46/m². Es un trabajo chico dentro de
-la obra de un parque, no un precio oficial de referencia.
+carpeta CAC D19 de 7 cm a $65.828,81/m² (2.164 m²) y fresado de 4 cm a $23.351,46/m², que a octubre de 2026 son
+$71.100/m² y $25.200/m². Es un trabajo chico dentro de la obra de un parque, no un precio oficial de referencia.
 
 Espesores: en las licitaciones municipales de La Plata la carpeta habitual es de 5 a 6 cm (Anexo II, planilla de
-oferta). Este plan usa 6 cm en calles y 7 cm en avenidas y diagonales (+$13.000/m²).
+oferta). Este plan usa 6 cm en calles y 7 cm en avenidas y diagonales (+$13.300/m²).
 
 Corrección respecto de la versión anterior: el "estándar plazas" (carpeta de 7 cm alrededor de Plaza Rocha, Italia y
 San Martín) no surge del pliego de la Plaza Rocha (mayo de 2024, $921,8 millones), que no incluye asfalto de calles:
 es una obra de arquitectura (solados, contrapiso, iluminación y paisajismo). Se retira esa referencia.
 
+3.1 Actualización por inflación de todos los valores
+
+Índice: ICC del INDEC, Gran Buenos Aires, nivel general (mide el costo de obra; para asfalto también pesa el
+combustible, así que es una aproximación razonable, la misma que usan las redeterminaciones de precios).
+
+ICC usado: febrero–diciembre de 2023 ≈ ×2,77 (estimado), 2024 +91,4%, 2025 +22,9%, enero–octubre de 2026 +26,5%.
+Mensual de 2026: junio 2,6%, julio 2,1%, agosto 2,5%, septiembre 1,5%, octubre 1,7%.
+
+Valor original                                 Fecha            Factor                    Octubre de 2026
+Cómputo municipal (fresado + carpeta + riego)  feb. 2023        ×8,24 (ICC)               $85.500 / m²
+Carpeta CABA, Parque Carrasco                  jun. 2026        ×1,080 (ICC jul.–oct.)    $71.100 / m²
+Presupuesto 2026 (Ente, Concejo)               año 2026         ×1,080 (*)                ver sección 7
+Presupuesto 2027 (secretarías, Cultura)        año 2027         ÷1,159 (**)               ver sección 7
+Primera etapa del Plan de Mantenimiento       mar. 2025        ×1,47 (ICC, estimado)     ≈ $173.000 M
+Licitaciones 40 a 44/2026                      nov. 2026        sin cambio (ya vigentes)  $79.197 M en total
+
+(*)  Un presupuesto anual está, en promedio, a precios de mitad de año: se lleva de junio a octubre de 2026 por el ICC.
+(**) El Presupuesto 2027 está en pesos de 2027. Crece un 25,2% sobre el de 2026 ($578.738 M contra $462.290 M);
+     descontando lo que ya subió de junio a octubre (×1,080), queda ÷1,159 para pasarlo a pesos de octubre de 2026.
+     Así costos y recursos quedan en la misma moneda y la cobertura no se infla.
+
 --------------------------------------------------------------------------------
 4. PRESUPUESTO
 --------------------------------------------------------------------------------
-A) Una cuadra tipo de calle (120 m × 8 m = 960 m²): 960 m² × $83.800 = $80,4 millones.
-B) Una cuadra de avenida (120 m × 14 m, carpeta de 7 cm): $162,6 millones.
+A) Una cuadra tipo de calle (120 m × 8 m = 960 m²): 960 m² × $85.500 = $82,1 millones.
+B) Una cuadra de avenida (120 m × 14 m, carpeta de 7 cm): 1.680 m² × $98.800 = $166 millones.
 
 C) Todo el Casco Urbano:
-   - Calles: 2,54 millones de m² × $83.800                                  = $213.000 millones
-   - Avenidas y diagonales: 1,67 millones de m² × $96.800                   = $162.000 millones
-   - Subtotal                                                               = $375.000 millones
+   - Calles: 2,54 millones de m² × $85.500                                  = $217.000 millones
+   - Avenidas y diagonales: 1,67 millones de m² × $98.800                   = $165.000 millones
+   - Subtotal                                                               = $382.000 millones
    - Contingencias 10% (bacheo profundo de base, señalización, ajuste de tapas y sumideros)
-   - TOTAL                                                                  = $412.000 millones (~USD 284 millones
-                                                                               a $1.450)
-   - Rango: $291.000 a $503.000 millones (según perímetro, anchos y precio unitario).
+   - TOTAL                                                                  = $420.000 millones
+   - Rango: $297.000 a $513.000 millones (según perímetro, anchos y precio unitario).
 
-No incluye: desagües pluviales nuevos, veredas, iluminación ni redeterminación de precios después de 2026.
-
---------------------------------------------------------------------------------
-5. CRONOGRAMA (A PARTIR DE 2028)
---------------------------------------------------------------------------------
-2027 — Preparación: relevamiento público del estado de cada cuadra, proyecto ejecutivo por zonas, pliegos y
-       licitación de la primera etapa.
-Plan principal 2028–2035 (8 años): 437 cuadras por año, $51.500 millones por año. Orden por zonas (cuadrantes entre
-       avenidas), empezando por las cuadras en peor estado y las de mayor tránsito y transporte público.
-Plan acelerado 2028–2031 (4 años): 874 cuadras por año, $103.000 millones por año, con cofinanciamiento provincial.
-
-Capacidad: en 2026 el municipio licitó carpeta asfáltica en 500 cuadras y bacheo en unas 9.000. El plan principal
-(437 cuadras por año) está en ese orden de magnitud; el acelerado requiere ampliar la capacidad de planta y frentes de
-obra.
+No incluye: desagües pluviales nuevos, veredas, iluminación ni redeterminación de precios después de octubre de 2026.
 
 --------------------------------------------------------------------------------
-6. FINANCIAMIENTO (PLAN PRINCIPAL, SIN NUEVOS IMPUESTOS)
+5. LO QUE YA ESTÁ LICITADO O EN MARCHA (PUNTO DE PARTIDA)
+--------------------------------------------------------------------------------
+El plan no arranca de cero ni se superpone con lo que el municipio ya contrató. Estado a diciembre de 2026:
+
+Plan de Obras y Mantenimiento Urbano, primera etapa (marzo de 2025 – septiembre de 2026): contratos firmados el
+18/03/2025 con seis empresas o UTE, una por zona, por $117.325 millones nominales (unos $173.000 millones a octubre
+de 2026, estimado con el ICC). Plazo de 18 meses, auditoría técnica de la UTN. Alcance: 2.000 cuadras en todo el
+partido (600 con carpeta asfáltica, 400 con cordón cuneta y 1.000 de tierra) y bacheo en 5.400 cuadras. Cada zona
+incluyó un sector del casco (norte, oeste, suroeste, sur, sureste y este), pero el criterio anunciado fue "desde los
+barrios hacia el centro". No hay un balance público de cuántas cuadras del casco recibieron carpeta.
+
+Plan de Mantenimiento Urbano 2027, segunda etapa (unos $80.000 millones; cinco licitaciones por $79.197 millones):
+Licitación                                         Presupuesto oficial   Estado (dic. 2026)
+40/2026 Pavimentación urbana (zonas 1 y 2)         $38.096 M             Sobres abiertos el 2/12, 7 ofertas
+43/2026 Conservación vial e hidráulica             $10.712 M             Sobres abiertos el 2/12, 7 ofertas
+44/2026 Avenidas primarias (sistema estructurante) $19.050 M             Sobres abiertos el 2/12, 6 ofertas
+41/2026 Limpieza de sumideros                      $3.362 M              Por abrir
+42/2026 Mantenimiento de calles de tierra          $7.977 M              Por abrir
+Ninguna está adjudicada todavía. En conjunto prevén carpeta asfáltica en 500 cuadras y bacheo en unas 9.000, en todo
+el partido.
+
+Zonas: la zona 1 es el casco norte (de la avenida 32 a la 52) con las localidades del norte y el oeste; la zona 2, el
+casco sur (desde la 52) con las del sur.
+
+Licitación 44/2026, avenidas del casco incluidas: 1, 7, 13, 19, 25, 31, 32, 38, 44, 51, 52, 53, 60, 66, 72, 120 y
+122; las diagonales 73 a 80 y los bulevares 81 a 84. Fuera del casco: 137, 143, 149, 155, 161, 167, 520 y 526.
+Los tramos se definen "según las condiciones de cada tramo" y no están publicados.
+
+Cómo lo contempla este plan:
+1. 2027 es el año de esas obras. El relevamiento de 2027 registra cada cuadra del casco que reciba carpeta nueva
+   por las licitaciones 40 y 44/2026 (o que la haya recibido en la primera etapa) y esa cuadra sale del plan: no se
+   vuelve a pagar.
+2. El costo baja en la misma medida. Cada 100 cuadras de avenida renovadas en el casco en 2027 restan unos $16.600
+   millones al total; cada 100 cuadras de calle, unos $8.200 millones. Si, por ejemplo, la 44/2026 renovara 250
+   cuadras de avenida dentro del casco, el plan pasaría de $420.000 a unos $378.500 millones.
+3. Las mismas zonas: el plan usa la división norte/sur del casco en la avenida 52 que ya usa el municipio, para que
+   cada etapa se pueda licitar dentro del esquema vigente.
+4. Financiamiento: el complemento vial del punto 7 ($18.823 M por año) equivale al 24% del Plan de Mantenimiento
+   Urbano 2027 (el 33% de lo que es pavimento: licitaciones 40 y 44/2026, $57.146 M). Desde 2028, esa parte del
+   casco pasa a ejecutarse dentro del plan, con su tablero; el resto sigue para los barrios.
+
+Pedido de información a la Municipalidad (Secretaría de Planeamiento, Obras y Servicios Públicos): tramos y cuadras de
+las licitaciones 40 y 44/2026 dentro del casco, y balance de la primera etapa. Con eso se ajusta el total.
+
+--------------------------------------------------------------------------------
+6. CRONOGRAMA (A PARTIR DE 2028)
+--------------------------------------------------------------------------------
+Orden de prioridad: primero la red principal (avenidas, diagonales y bulevares), que lleva los colectivos, el tránsito
+pesado y las emergencias y conecta todo el casco; después el resto de las calles, empezando por las que tienen
+recorridos de colectivo o dan acceso a hospitales y escuelas, y siguiendo por las de peor estado según el
+relevamiento.
+
+Etapa                                         Cuadras    Costo (con 10% de contingencias)
+1. Red principal: avenidas, diagonales y      ~950       $181.500 millones
+   bulevares (119 km, 1,67 millones de m²)
+2. Calles con colectivo, accesos a hospitales  ~2.550     $238.900 millones (etapas 2 y 3 juntas; la
+   y escuelas                                             división sale del relevamiento de 2027)
+3. Resto de las calles, de peor a mejor estado
+TOTAL                                         ~3.500     $420.000 millones
+
+2027 — Preparación: relevamiento público del estado de cada cuadra (incluidas las que renueven las licitaciones 40 y
+       44/2026, que se descuentan), mapa de recorridos de colectivo, proyecto ejecutivo, pliegos y licitación de la
+       etapa 1.
+
+Plan principal (8 años, $52.500 millones por año):
+  2028 – mediados de 2031   Etapa 1, red principal: unas 275 cuadras de avenida por año.
+  mediados de 2031 – 2032   Etapa 2, calles con colectivo y accesos a hospitales y escuelas.
+  2033 – 2035               Etapa 3, resto de las calles: unas 560 cuadras de calle por año en las etapas 2 y 3.
+  (En promedio, 437 cuadras por año: la cuadra de avenida cuesta el doble que la de calle.)
+
+Plan acelerado (4 años, $105.000 millones por año, con cofinanciamiento provincial):
+  2028 – mediados de 2029   Etapa 1, red principal: unas 550 cuadras de avenida por año.
+  mediados de 2029 – 2031   Etapas 2 y 3: unas 1.120 cuadras de calle por año.
+
+Si la licitación 44/2026 renueva en 2027 parte de la red principal del casco, la etapa 1 se acorta en la misma medida
+y las calles empiezan antes.
+
+Capacidad: para 2027 el municipio licitó carpeta asfáltica en 500 cuadras y bacheo en unas 9.000 (sección 5). La
+etapa 1 del plan principal (275 cuadras de avenida por año) está por debajo de eso; las etapas 2 y 3 (560 cuadras de
+calle por año) están en ese orden. El plan acelerado requiere ampliar la capacidad de planta y frentes de obra.
+
+--------------------------------------------------------------------------------
+7. FINANCIAMIENTO (PLAN PRINCIPAL, SIN NUEVOS IMPUESTOS)
 --------------------------------------------------------------------------------
 Presupuesto municipal: $462.290 millones en 2026 (Ordenanza N° 12.686) y $578.738 millones proyectados para 2027.
+Montos en pesos de octubre de 2026 (entre paréntesis, el valor nominal de la fuente).
 
 Reasignaciones propuestas (por año):
 1. Ente Municipal de La Plata: eliminar las remesas de la Administración Central.
    Presupuesto 2026: $6.019 millones, de los cuales $1.334 millones son recursos propios y $4.685 millones remesas
-   (Ordenanza N° 12.686, art. 6).                                                         $4.685 millones
+   (Ordenanza N° 12.686, art. 6). Remesas a octubre de 2026: $5.061 M.                     $5.061 millones
 2. Estructuras políticas (2027): Secretaría General $38.946 M, Jefatura de Gabinete $20.195 M, Secretaría Privada
-   $2.053 M, Relaciones con la Comunidad $837 M y Relaciones Internacionales $162 M = $62.193 M. Reducción del 35%,
-   a precisar por programa (estas jurisdicciones incluyen también servicios y personal no político).     $21.768 millones
-3. Cultura, festivales y pauta no esencial (2027: $10.711 M), reducción del 50%.           $5.356 millones
+   $2.053 M, Relaciones con la Comunidad $837 M y Relaciones Internacionales $162 M = $62.193 M nominales de 2027
+   ($53.667 M a octubre de 2026). Reducción del 35%, a precisar por programa (estas jurisdicciones incluyen también
+   servicios y personal no político).                                                      $18.784 millones
+3. Cultura, festivales y pauta no esencial (2027: $10.711 M; $9.243 M a octubre de 2026), reducción del 50%.
+                                                                                           $4.621 millones
 4. Áreas administrativas superpuestas (2027): Economía Popular $3.046 M, Coordinación $3.355 M y Modernización
-   $960 M = $7.361 M, fusión y reducción del 50%.                                          $3.680 millones
-5. Concejo Deliberante (2026: $6.278 M), reducción del 30% del gasto de funcionamiento.     $1.883 millones
+   $960 M = $7.361 M ($6.352 M a octubre de 2026), fusión y reducción del 50%.              $3.176 millones
+5. Concejo Deliberante (2026: $6.278 M; $6.782 M a octubre de 2026), reducción del 30% del gasto de funcionamiento.
+                                                                                           $2.035 millones
 
-TOTAL REASIGNACIONES: $37.372 millones por año = 73% del plan principal (36% del acelerado).
-Complemento desde la partida vial vigente: $14.144 millones por año (18% de los $79.197 millones licitados en 2026
-para todo el partido). El resto de la partida vial sigue destinado a los barrios fuera del casco.
+TOTAL REASIGNACIONES: $33.677 millones por año = 64% del plan principal (32% del acelerado).
+Complemento desde la partida vial vigente: $18.823 millones por año (24% de los $79.197 millones del Plan de
+Mantenimiento Urbano 2027, licitado en 2026 para todo el partido). El resto de la partida vial sigue destinado a los barrios fuera del casco.
 
 Correcciones respecto de la versión anterior:
-- Ente Municipal: el ahorro posible son las remesas ($4.685 M), no el presupuesto total ($6.019 M); sus recursos
-  propios son $1.334 M, no ~$130 M.
+- Ente Municipal: el ahorro posible son las remesas, no el presupuesto total ($6.019 M); sus recursos propios son
+  $1.334 M, no ~$130 M.
 - Estructuras políticas: la suma de las partidas es $62.193 M (antes figuraba $58.997 M).
 - Contrataciones directas de mantenimiento: se retira el punto; en julio de 2026, tras la observación del Tribunal de
   Cuentas, ese esquema fue reemplazado por uno licitado.
-- Cobertura: los recortes cubren el 73% del plan a 8 años, no el 71% del plan a 4 años.
+- Moneda homogénea: antes se mezclaban costos de septiembre de 2026 con presupuestos nominales de 2026 y 2027. Con
+  todo en pesos de octubre de 2026, los recortes cubren el 64% del plan a 8 años (no el 71% del plan a 4 años, ni el
+  73% de la versión anterior de este dossier).
 
 --------------------------------------------------------------------------------
-7. FUENTES
+8. FUENTES
 --------------------------------------------------------------------------------
 Obra vial y precios
 1. Municipalidad de La Plata — Cómputo y Presupuesto Oficial, Zona 2 (mes base febrero de 2023).
@@ -132,10 +229,18 @@ Obra vial y precios
    https://www.laplata.gob.ar:8080/web-central/uploads/archivos/4107046580244412065.pdf
 4. GCABA — Balance de economías y demasías, "Parque Carrasco – Etapa 2", IF-2026-28506320-GCABA-DGO (18/06/2026).
    https://documentosboletinoficial.buenosaires.gob.ar/publico/PE-DIS-MMIGC-DGO-22-26-ANX.pdf
-5. INDEC — Índice del Costo de la Construcción (ICC), Gran Buenos Aires.
+5. INDEC — Índice del Costo de la Construcción (ICC), Gran Buenos Aires. Informe de octubre de 2026 (17/11/2026).
    https://www.indec.gob.ar/Nivel4/Tema/3/5/33
-6. Licitaciones Públicas N° 40/2026 ($38.096 M, pavimentación urbana, dos zonas), N° 43/2026 ($10.712 M, conservación
-   vial e hidráulica) y N° 44/2026 ($19.049,6 M, 25 avenidas y carpeta en 500 cuadras).
+   https://www.indec.gob.ar/uploads/informesdeprensa/icc_11_266E108A19A1.pdf
+6. Licitaciones Públicas N° 40/2026 ($38.096 M, pavimentación urbana, dos zonas), N° 41/2026 ($3.362 M, sumideros),
+   N° 42/2026 ($7.977 M, calles de tierra), N° 43/2026 ($10.712 M, conservación vial e hidráulica) y N° 44/2026
+   ($19.049,6 M, 25 avenidas, 8 diagonales y 4 bulevares; carpeta en 500 cuadras). Apertura de sobres: 2/12/2026.
+   https://www.0221.com.ar/la-plata/avanza-el-millonario-plan-obras-la-plata-asfaltar-25-venidas-y-mejorar-el-mantenimiento-urbano-n138441
+   https://www.0221.com.ar/la-plata/cuales-son-las-avenidas-diagonales-y-los-bulevares-la-plata-que-seran-asfaltados-2027-n138469
+   https://www.puntocapitalnoticias.com/la-plata-destinara-casi-80-000-millones-a-reparar-calles-pavimentar-avenidas-y-mejorar-desagues-en-2027/
+   Primera etapa (contratos del 18/03/2025, montos por zona):
+   https://www.0221.com.ar/la-plata/cuales-son-y-cuanto-cobraran-las-empresas-que-mantendran-las-calles-la-plata-n106822
+   https://www.todoprovincial.com/empieza-la-intervencion-de-2-mil-cuadras-en-la-plata-desde-los-barrios-hacia-el-centro/
    https://www.laplata1.com/2026-10-27/alak-destinara-mas-de-38-mil-millones-para-obras-de-pavimentacion-y-mejoras-en-las-calles-de-la-plata-126870/
    https://www.puntocapitalnoticias.com/la-plata-licita-obras-por-mas-de-19-000-millones-para-pavimentar-25-avenidas/
 7. Cartografía: OpenStreetMap (© colaboradores de OpenStreetMap, ODbL).
@@ -148,11 +253,11 @@ Presupuesto municipal
 10. Contrataciones de mantenimiento con cooperativas (reemplazo del esquema directo, julio de 2026).
    https://www.0221.com.ar/la-plata/adjudicaron-la-plata-el-mantenimiento-del-espacio-publico-los-barrios-53-cooperativas-trabajo-n131833
 
-Pendiente de verificar antes de presentar: el cierre anual 2023 del ICC (estimado) y la apertura por programa de las
-secretarías del punto 6.2.
+Pendiente de verificar antes de presentar: el cierre anual 2023 del ICC (estimado), la apertura por programa de las
+secretarías del punto 7.2 y, cuando salga (mediados de diciembre de 2026), el ICC de noviembre.
 
 --------------------------------------------------------------------------------
-8. PIEZA DE DIFUSIÓN
+9. PIEZA DE DIFUSIÓN
 --------------------------------------------------------------------------------
 TÍTULO: PLAN CALLE NUEVA 2028
 SUBTÍTULO: Todas las calles del Casco Urbano de La Plata, renovadas en 8 años, sin subir un solo impuesto.
@@ -160,25 +265,26 @@ SUBTÍTULO: Todas las calles del Casco Urbano de La Plata, renovadas en 8 años,
 Alrededor de algunas plazas remodeladas hay asfalto nuevo, pero a pocas cuadras los pozos rompen trenes delanteros,
 frenan los colectivos y complican la vida diaria de los platenses.
 
-Hicimos la cuenta con números oficiales:
-- Renovar una cuadra (120 m × 8 m) con fresado y carpeta asfáltica nueva: $80 millones.
-- Todo el Casco Urbano (437 km, unas 3.500 cuadras): $412.000 millones.
-- El plan: desde 2028, 437 cuadras por año durante 8 años, $51.500 millones por año.
+Hicimos la cuenta con números oficiales, actualizados a octubre de 2026:
+- Renovar una cuadra (120 m × 8 m) con fresado y carpeta asfáltica nueva: $82 millones.
+- Todo el Casco Urbano (437 km, unas 3.500 cuadras): $420.000 millones.
+- El plan: desde 2028, $52.500 millones por año durante 8 años. Primero todas las avenidas, diagonales y bulevares
+  (2028–2031); después, el resto de las calles.
 
 ¿De dónde sale la plata? Sin tocar Salud, Educación ni Seguridad:
-- $4.685 millones por año dejando de cubrir con remesas al Ente Municipal de La Plata.
-- $21.768 millones por año reduciendo un 35% las estructuras políticas (Secretaría General, Jefatura de Gabinete,
+- $5.061 millones por año dejando de cubrir con remesas al Ente Municipal de La Plata.
+- $18.784 millones por año reduciendo un 35% las estructuras políticas (Secretaría General, Jefatura de Gabinete,
   Secretaría Privada, Relaciones con la Comunidad e Internacionales).
-- $5.356 millones por año reduciendo a la mitad festivales, recitales masivos y pauta no esencial.
-- $3.680 millones por año fusionando Economía Popular, Coordinación y Modernización.
-- $1.883 millones por año reduciendo un 30% el gasto del Concejo Deliberante.
-Total: $37.372 millones por año, el 73% del plan. El 27% restante sale de la partida vial que ya existe.
+- $4.621 millones por año reduciendo a la mitad festivales, recitales masivos y pauta no esencial.
+- $3.176 millones por año fusionando Economía Popular, Coordinación y Modernización.
+- $2.035 millones por año reduciendo un 30% el gasto del Concejo Deliberante.
+Total: $33.677 millones por año, el 64% del plan. El 36% restante sale de la partida vial que ya existe.
 
 Con apoyo de la Provincia, el mismo plan se puede hacer en 4 años. Cada cuadra, con su precio y su avance, publicada
 en internet.
 
 --------------------------------------------------------------------------------
-9. PROYECTO DE DECLARACIÓN — HONORABLE CÁMARA DE DIPUTADOS DE LA PROVINCIA DE BUENOS AIRES
+10. PROYECTO DE DECLARACIÓN — HONORABLE CÁMARA DE DIPUTADOS DE LA PROVINCIA DE BUENOS AIRES
 --------------------------------------------------------------------------------
 PROYECTO DE DECLARACIÓN
 
@@ -191,7 +297,8 @@ Públicos y de la Dirección de Vialidad de la Provincia de Buenos Aires, celebr
 convenio de cofinanciamiento del "Plan Calle Nueva 2028", destinado a la renovación integral de las calles del Casco
 Urbano de la ciudad de La Plata, comprendido entre las avenidas 31, 32, 72 y 122, mediante fresado y carpeta asfáltica
 nueva, con el objetivo de ejecutarlo en cuatro (4) años a partir de 2028, en lugar de los ocho (8) años que permite el
-financiamiento municipal, y con un tablero público de seguimiento de cada cuadra intervenida.
+financiamiento municipal, priorizando la red principal de avenidas, diagonales y bulevares, y con un tablero público
+de seguimiento de cada cuadra intervenida.
 
 FUNDAMENTOS
 
@@ -207,12 +314,14 @@ Plata y cientos de miles de vecinos de toda la región capital.
 
 Con los precios del cómputo oficial de la Municipalidad de La Plata actualizados por el Índice del Costo de la
 Construcción del INDEC, renovar una cuadra tipo de 120 metros por 8 metros con fresado y carpeta asfáltica nueva
-cuesta unos $80 millones, y el Casco Urbano completo, unos $412.000 millones a valores de 2026.
+cuesta unos $82 millones, y el Casco Urbano completo, unos $420.000 millones a valores de octubre de 2026.
 
-La Municipalidad puede financiar un plan de ocho años (unas 437 cuadras y $51.500 millones por año) reasignando
+El plan renueva primero la red principal de avenidas, diagonales y bulevares, por donde circulan el transporte
+público, el tránsito pesado y los servicios de emergencia, y luego el resto de las calles. La Municipalidad puede
+financiar un plan de ocho años ($52.500 millones por año, unas 437 cuadras por año en promedio) reasignando
 partidas no prioritarias de su presupuesto, sin crear tributos, y complementando con una parte de su partida vial
 vigente. Para completar la obra en cuatro años, como corresponde a la urgencia del problema, se necesitan unos
-$65.660 millones anuales adicionales, que esta Honorable Cámara propone cofinanciar desde la Provincia mediante un
+$71.300 millones anuales adicionales, que esta Honorable Cámara propone cofinanciar desde la Provincia mediante un
 convenio específico.
 
 Se propicia, además, que toda inversión del plan cuente con un tablero público de seguimiento geolocalizado,

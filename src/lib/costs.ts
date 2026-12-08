@@ -7,17 +7,17 @@ import type { Kpis } from "./domain/kpis";
 export type Range = [number, number, number];
 
 export const COSTS = {
-  asOf: "septiembre de 2026",
+  asOf: "octubre de 2026",
   /** Ancho medio de calzada del casco (calles de ~9 m, avenidas por mano de ~11 m), en metros. */
   widthM: 9.7,
   /** Largo medio de una cuadra del casco (data/cuadras.json), en metros. */
   cuadraM: 127,
   /** Fresado y carpeta asfáltica nueva (6 cm) sobre la base existente, $/m². Para cuadras gastadas.
    *  Cómputo municipal de La Plata (feb. 2023) actualizado por el ICC del INDEC (docs/COSTOS.md). */
-  rehab: [78_000, 84_000, 90_000] as Range,
+  rehab: [80_000, 85_500, 91_000] as Range,
   /** Pavimento de cero: excavación, subrasante, base, carpeta y cordón cuneta, $/m². Para cuadras muy deterioradas
    *  y para "todo de cero". La carpeta de arriba más base y cordón (docs/COSTOS.md). */
-  rebuild: [110_000, 130_000, 160_000] as Range,
+  rebuild: [112_000, 133_000, 163_000] as Range,
 };
 
 const times = (r: Range, k: number): Range => [r[0] * k, r[1] * k, r[2] * k];

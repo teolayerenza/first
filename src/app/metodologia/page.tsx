@@ -74,7 +74,7 @@ export default function MetodologiaPage() {
         </p>
         <p>De dónde salen los precios:</p>
         <ul className="list-disc pl-5">
-          <li>Cómputo y presupuesto oficial de la Municipalidad de La Plata (Zona 2, precios de febrero de 2023): carpeta de concreto asfáltico de 6 cm, riego de imprimación y fresado, con gastos generales, beneficio e impuestos. Actualizado a septiembre de 2026 con el Índice del Costo de la Construcción del INDEC (unas 8 veces).</li>
+          <li>Cómputo y presupuesto oficial de la Municipalidad de La Plata (Zona 2, precios de febrero de 2023): carpeta de concreto asfáltico de 6 cm, riego de imprimación y fresado, con gastos generales, beneficio e impuestos. Actualizado a octubre de 2026 con el Índice del Costo de la Construcción del INDEC (×8,24).</li>
           <li>Ciudad de Buenos Aires, contrato “Parque Carrasco – Etapa 2” (junio de 2026): carpeta CAC D19 de 7 cm a $65.828,81 el m², fresado de 4 cm a $23.351,46 y base de hormigón H21 a $43.556,11.</li>
           <li>La Plata, Licitación 40/2026 (pavimentación urbana, dos zonas): presupuesto oficial de $38.096 millones; Licitación 44/2026: $19.050 millones para repavimentar 25 avenidas y carpeta asfáltica en 500 cuadras.</li>
           <li>Plan 1.000 Cuadras de La Plata (2024): unos $70 millones por cuadra; una licitación de Bahía Blanca, $64 millones por cuadra con base, carpeta, cordón cuneta y badenes.</li>

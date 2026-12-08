@@ -9,30 +9,32 @@ estado: por eso no está en `src/lib/domain` ni en SQL.
 - **Superficie:** km del estado × 1.000 × ancho medio de calzada (**9,7 m**: calles de ~9 m y avenidas por mano de
   ~11 m; sale de 312,8 km de calles a 9 m + 175,2 km de avenidas a 11 m + 7,2 km de plazas a 9 m ≈ 4,8 millones de m²
   en 495 km).
-- **Gastada → fresado + carpeta asfáltica nueva de 6 cm:** $78.000 / $84.000 / $90.000 por m² (bajo / medio / alto).
+- **Gastada → fresado + carpeta asfáltica nueva de 6 cm:** $80.000 / $85.500 / $91.000 por m² (octubre de 2026) (bajo / medio / alto).
   Sale del cómputo municipal de La Plata (abajo) actualizado por el ICC del INDEC.
-- **Muy deteriorada → pavimento de cero** (excavación, subrasante, base, carpeta y cordón cuneta): $110.000 / $130.000 /
-  $160.000 por m². Es la carpeta anterior más base (la base de hormigón H21 del contrato de CABA, $43.556/m², como techo),
+- **Muy deteriorada → pavimento de cero** (excavación, subrasante, base, carpeta y cordón cuneta): $112.000 / $133.000 /
+  $163.000 por m² (octubre de 2026). Es la carpeta anterior más base (la base de hormigón H21 del contrato de CABA, $43.556/m², como techo),
   movimiento de suelos y cordón cuneta (~$55.000 el metro, dos lados en ~9,7 m de calzada ≈ $11.000/m²).
 - **Nueva y buena:** sin costo.
 - **Cuadra media del casco:** 127 m (promedio de `data/cuadras.json`) × 9,7 m = 1.232 m² → con fresado y carpeta ≈
-  **$103 millones**; de cero ≈ **$160 millones** (entre $136 y $197 millones).
-- **Todo el casco de cero:** 4,8 millones de m² × $130.000 ≈ **$624 mil millones** (entre $528 y $768 mil millones).
-  Solo fresado y carpeta en todo: ≈ $403 mil millones.
+  **$105 millones**; de cero ≈ **$164 millones** (entre $138 y $201 millones).
+- **Todo el casco de cero:** 4,8 millones de m² × $133.000 ≈ **$638 mil millones** (entre $538 y $782 mil millones).
+  Solo fresado y carpeta en todo: ≈ $410 mil millones.
 
 ### Actualización del cómputo municipal (La Plata, Zona 2, mes base febrero de 2023)
 
-| Ítem | Costo-costo feb. 2023 | Precio final feb. 2023 (× 1,648)* | Sep. 2026 (× ~8,1 ICC) |
+| Ítem | Costo-costo feb. 2023 | Precio final feb. 2023 (× 1,648)* | Oct. 2026 (× 8,24 ICC) |
 |---|---|---|---|
 | Carpeta de concreto asfáltico 6 cm | $5.601,66/m² | $9.233/m² | |
 | Riego de imprimación | $288,27/m² | $475/m² | |
 | Fresado 5 cm | $407,72/m² | $672/m² | |
-| **Fresado + carpeta + riego** | | **$10.380/m²** | **≈ $83.800/m²** (entre $78.700 y $89.200) |
+| **Fresado + carpeta + riego** | | **$10.380/m²** | **≈ $85.500/m²** (entre $80.300 y $91.000) |
 
 \* 1,648 = total general / costo neto del mismo cómputo: gastos generales 15%, financieros 2%, beneficio 10%, IVA +
 IIBB + imp. al cheque 25,95% y honorarios 1,6%.
 Factor ICC (INDEC, Gran Buenos Aires): feb.–dic. 2023 ≈ ×2,77 (estimado: no se encontró el cierre anual 2023),
-2024 +91,4%, 2025 +22,9%, enero–septiembre 2026 +23,9% → ≈ ×8,1. El ICC mide vivienda; el asfalto sigue también al
+2024 +91,4%, 2025 +22,9%, enero–octubre 2026 +26,5% (informe del 17/11/2026) → ≈ ×8,24. Los precios de otras
+fechas de esta tabla son nominales de su fecha: para compararlos, llevarlos a octubre de 2026 con el ICC
+(p. ej. CABA jun. 2026 × 1,080 → carpeta ≈ $71.100/m²). El ICC mide vivienda; el asfalto sigue también al
 combustible, así que es una aproximación.
 - **Proyección:** costo de lo relevado × (km totales / km relevados). Con poco relevado es gruesa y el tablero lo dice.
 - No incluye desagües, veredas, iluminación ni señalización.
