@@ -2,6 +2,7 @@
 DOSSIER DE PROYECTO: PLAN CALLE NUEVA 2028
 Renovación integral de las calles del Casco Urbano de La Plata
 Versión corregida — diciembre de 2026
+Autor: Teo Layerenza — teolayer@gmail.com
 ================================================================================
 
 Todos los montos están en pesos de octubre de 2026, el último Índice del Costo de la Construcción (ICC) publicado
@@ -21,6 +22,8 @@ por el INDEC (17 de noviembre de 2026). Los precios y presupuestos de fechas ant
   Municipal ($33.677 millones por año, 64% del costo anual) y el 36% restante ($18.823 millones por año) desde la
   partida vial vigente (equivale al 24% del Plan de Mantenimiento Urbano 2027, licitado en 2026).
 - Punto de partida: lo ya licitado para 2027 (licitaciones 40 a 44/2026) se descuenta del plan (sección 5).
+- Durabilidad: 10 a 15 años sin volver a hacer la carpeta de cada cuadra renovada, con base sana, restricción de
+  aperturas de 5 años, garantía de 3 años y mantenimiento preventivo (sección 6.1).
 - Transparencia: tablero público, cuadra por cuadra, con lo licitado, lo ejecutado y los precios adjudicados.
 
 --------------------------------------------------------------------------------
@@ -183,6 +186,29 @@ Capacidad: para 2027 el municipio licitó carpeta asfáltica en 500 cuadras y ba
 etapa 1 del plan principal (275 cuadras de avenida por año) está por debajo de eso; las etapas 2 y 3 (560 cuadras de
 calle por año) están en ese orden. El plan acelerado requiere ampliar la capacidad de planta y frentes de obra.
 
+6.1 Cuánto dura: una vez hecha, la cuadra no se vuelve a tocar
+
+Meta del plan: 10 a 15 años sin volver a hacer la carpeta de una cuadra renovada (unos 10 en avenidas con colectivos
+y tránsito pesado, hasta 15 en calles). Es la vida útil habitual de una carpeta asfáltica nueva de 6 a 7 cm sobre
+una base sana y con mantenimiento preventivo; se pide al LEMaC (Centro de Investigaciones Viales de la UTN La Plata;
+la UTN ya hace la auditoría técnica del plan municipal) que la valide para el tránsito de cada etapa.
+
+Lo que la garantiza, y que va en los pliegos:
+1. Base sana: antes de la carpeta se rehace la base donde está rota (bacheo profundo, incluido en el 10% de
+   contingencias). Una carpeta nueva sobre una base rota se fisura en dos o tres años.
+2. Primero los caños, después el asfalto: antes de renovar cada zona, ABSA, Camuzzi, Edelap y las empresas de
+   telecomunicaciones hacen las obras que tengan pendientes. Después rige una restricción de aperturas de 5 años
+   en las cuadras renovadas, salvo emergencias; quien rompa repone con el mismo estándar, a su cargo y con
+   control municipal.
+3. Calidad medida: ensayos de espesor y compactación por cuadra (testigos) y garantía de la empresa de 3 años
+   (hoy lo habitual es 1), publicados en el tablero.
+4. Mantenimiento preventivo: sellado de fisuras a los 3–5 años y un tratamiento superficial delgado cerca de los
+   8 años. Cuesta una fracción de rehacer la carpeta y es lo que la lleva de 10 a 15 años.
+
+Cuentas: una cuadra de calle cuesta $82 millones. Si dura 12 años, son unos $6,8 millones por año, sin bacheo
+recurrente en esa cuadra. A partir de 2036 el casco pasa de reconstruir a mantener: con un ciclo de 12 años,
+unas 290 cuadras por año de mantenimiento, a una fracción del costo actual.
+
 --------------------------------------------------------------------------------
 7. FINANCIAMIENTO (PLAN PRINCIPAL, SIN NUEVOS IMPUESTOS)
 --------------------------------------------------------------------------------
@@ -280,6 +306,9 @@ Hicimos la cuenta con números oficiales, actualizados a octubre de 2026:
 - $2.035 millones por año reduciendo un 30% el gasto del Concejo Deliberante.
 Total: $33.677 millones por año, el 64% del plan. El 36% restante sale de la partida vial que ya existe.
 
+Y una vez hecha, cada cuadra queda de 10 a 15 años sin volver a romperse: base sana, 5 años sin aperturas de las
+empresas de servicios, garantía de 3 años y mantenimiento preventivo.
+
 Con apoyo de la Provincia, el mismo plan se puede hacer en 4 años. Cada cuadra, con su precio y su avance, publicada
 en internet.
 
@@ -297,8 +326,9 @@ Públicos y de la Dirección de Vialidad de la Provincia de Buenos Aires, celebr
 convenio de cofinanciamiento del "Plan Calle Nueva 2028", destinado a la renovación integral de las calles del Casco
 Urbano de la ciudad de La Plata, comprendido entre las avenidas 31, 32, 72 y 122, mediante fresado y carpeta asfáltica
 nueva, con el objetivo de ejecutarlo en cuatro (4) años a partir de 2028, en lugar de los ocho (8) años que permite el
-financiamiento municipal, priorizando la red principal de avenidas, diagonales y bulevares, y con un tablero público
-de seguimiento de cada cuadra intervenida.
+financiamiento municipal, priorizando la red principal de avenidas, diagonales y bulevares, con estándares que aseguren
+una vida útil de diez (10) a quince (15) años por cuadra, y con un tablero público de seguimiento de cada cuadra
+intervenida.
 
 FUNDAMENTOS
 
@@ -323,6 +353,10 @@ partidas no prioritarias de su presupuesto, sin crear tributos, y complementando
 vigente. Para completar la obra en cuatro años, como corresponde a la urgencia del problema, se necesitan unos
 $71.300 millones anuales adicionales, que esta Honorable Cámara propone cofinanciar desde la Provincia mediante un
 convenio específico.
+
+Cada cuadra renovada debe durar entre 10 y 15 años sin volver a hacerse: el plan exige rehacer la base donde esté
+rota, coordinar antes las obras de las empresas de servicios públicos, restringir las aperturas durante 5 años,
+garantía de obra de 3 años y mantenimiento preventivo.
 
 Se propicia, además, que toda inversión del plan cuente con un tablero público de seguimiento geolocalizado,
 detallando cuadras intervenidas, precios unitarios adjudicados y certificados de calidad de obra.
